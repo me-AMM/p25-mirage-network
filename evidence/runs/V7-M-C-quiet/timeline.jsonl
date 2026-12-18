@@ -1,0 +1,3 @@
+{"event": "touch", "tier": "quarantine", "src": "10.10.1.17", "decoy": "ids:2500002:10.10.3.20", "dport": 5432, "touch_ts": 1797638183.103293, "alarm_delay_s": 0.103, "first": true, "profile": "C", "protected": false, "t": 1797638183.2061284}
+{"event": "quarantine", "src": "10.10.1.17", "ok": true, "server_drop": true, "touch_to_quarantine_s": 0.134, "touch_to_server_cut_s": 0.237, "pfctl_s": 0.031, "t": 1797638183.3408668}
+{"event": "touch", "tier": "dup", "src": "10.10.1.17", "decoy": "ids:2500002:10.10.3.20", "dport": 5432, "touch_ts": 1797638183.103786, "alarm_delay_s": 0.238, "first": false, "profile": "C", "protected": false, "t": 1797638183.3413343}

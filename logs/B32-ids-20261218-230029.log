@@ -1,0 +1,35 @@
+﻿EPOCH=1797627632
+--- pull jasonish/suricata:latest
+GATE image pulled: PASS
+INFO image size 683 MB
+INFO suricata version 8.0.9
+INFO ET ruleset suricata-8.0
+GATE ET emerging-scan rules: PASS (286 rules)
+INFO rules total 288
+GATE GRO off: PASS
+grep: /home/abot/p25/logs/suricata/suricata.log: No such file or directory
+GATE suricata started: FAIL
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/emerging-scan.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/p25.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25': Read-only file system
+INFO ids-log Checking for capability sys_nice: yes
+INFO ids-log Checking for capability net_admin: yes
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/p25-local.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/emerging-scan.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/p25.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25': Read-only file system
+INFO ids-log Checking for capability sys_nice: yes
+INFO ids-log Checking for capability net_admin: yes
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/p25-local.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/emerging-scan.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25/p25.rules': Read-only file system
+INFO ids-log chown: changing ownership of '/etc/suricata/p25': Read-only file system
+grep: /home/abot/p25/logs/suricata/suricata.log: No such file or directory
+grep: /home/abot/p25/logs/suricata/suricata.log: No such file or directory
+INFO ids mem 0B / 0B
+--- controller patch: read eve.json alerts
+INFO controller patched
+GATE controller compiles: PASS
+GATE controller active: PASS
+INFO profile profile: C | pfSense ssh: ok
+BLOCK RESULT: FAIL

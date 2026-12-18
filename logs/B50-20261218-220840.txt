@@ -1,0 +1,177 @@
+﻿##### B50-all-runs.ps1
+RUN O1-A-quiet-1  setup=A  style=quiet
+
+
+run                   : O1-A-quiet-1
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+RUN O1-A-quiet-2  setup=A  style=quiet
+
+
+run                   : O1-A-quiet-2
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+RUN O1-A-quiet-3  setup=A  style=quiet
+
+
+run                   : O1-A-quiet-3
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+RUN M-A-loud  setup=A  style=loud
+
+
+run                   : M-A-loud
+setup                 : A
+style                 : loud
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 42.8
+
+
+
+
+RUN M-A-quiet  setup=A  style=quiet
+
+
+run                   : M-A-quiet
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+RUN M-B-loud  setup=B  style=loud
+
+
+run                   : M-B-loud
+setup                 : B
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.098
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 4.6
+
+
+
+
+RUN M-B-quiet  setup=B  style=quiet
+
+
+run                   : M-B-quiet
+setup                 : B
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+RUN M-C-loud  setup=C  style=loud
+
+
+run                   : M-C-loud
+setup                 : C
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.046
+quarantined           : True
+touch_to_quarantine_s : 0.067
+real_file_access      : False
+twin_access           : True
+attack_seconds        : 4.5
+
+
+
+
+RUN M-C-quiet  setup=C  style=quiet
+
+
+run                   : M-C-quiet
+setup                 : C
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+
+
+
+
+O1 real route worked with no decoys: 3 / 3
+GATE O1 (3 of 3): PASS
+GATE O2 (quarantine <= 5 s, 0.067 s): PASS
+GATE O3 (redirected to twin, real file safe): PASS
+GATE O4 (6 measured runs recorded): PASS
+BLOCK RESULT: PASS
+
+run          setup style decoy_touched alarm_delay_s quarantined touch_to_quarantine_s real_file_access twin_access attack_seconds
+---          ----- ----- ------------- ------------- ----------- --------------------- ---------------- ----------- --------------
+trial-C-loud C     loud  True          0.01          True        0.034                 False            False       315.6         
+trial-C-loud C     loud  True          0.008         True        0.028                 False            True        4.5           
+O1-A-quiet-1 A     quiet False                       False                             True             False       0.2           
+O1-A-quiet-2 A     quiet False                       False                             True             False       0.2           
+O1-A-quiet-3 A     quiet False                       False                             True             False       0.2           
+M-A-loud     A     loud  False                       False                             True             False       42.8          
+M-A-quiet    A     quiet False                       False                             True             False       0.2           
+M-B-loud     B     loud  True          0.098         False                             True             False       4.6           
+M-B-quiet    B     quiet False                       False                             True             False       0.2           
+M-C-loud     C     loud  True          0.046         True        0.067                 False            True        4.5           
+M-C-quiet    C     quiet False                       False                             True             False       0.2           
+
+
+

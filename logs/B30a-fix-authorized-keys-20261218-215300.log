@@ -1,0 +1,10 @@
+﻿EPOCH=1797623582
+before: line lengths = 200 
+after: lines=2 claude-line=1 ctl-line=1
+GATE authorized_keys repaired: PASS
+--- info: newline structure of admin authorizedkeys stored in config.xml
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHQrG5CssMXt7Y3vuzb55puJ4JlXnZbjepT5aIOJi1nC claude-p2
+
+256 SHA256:tQ9IzLAFF/6HLdm7mT6Wy3JREDlsHCXGhfbRUkHG2uo claude-p25 (ED2
+256 SHA256:qagb2aljdPFNtOBqUzTn3AT7/IUt+yLxbGohV9jgsaI mirage-ctl (ED2
+BLOCK RESULT: PASS

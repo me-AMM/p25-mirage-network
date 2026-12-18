@@ -1,0 +1,9 @@
+﻿EPOCH=1797623103
+parse_config defined in: /etc/inc/config.lib.inc
+PHP_OK
+p25 rules=5  rdr-to-twin=1  decoy table entries=15
+rdr on em2 inet proto tcp from <MIRAGE_SRC> to 10.10.3.20 port = postgresql -> 10.10.9.20
+--- table persistence test (does a controller-added entry survive a filter reload?)
+INFO persistence: entry SURVIVED reload
+GATE pfsense policy: PASS
+BLOCK RESULT: PASS

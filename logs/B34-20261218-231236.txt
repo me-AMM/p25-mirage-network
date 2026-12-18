@@ -1,0 +1,7 @@
+﻿##### B34-ids-tune.sh
+EPOCH=1797628358
+INFO ET scan rules before=286 after=282 disabled=4 total_loaded=284
+GATE tuned rules loaded (284): PASS
+INFO sha256 967ac0e6efd7822e65b91738ae8e786a6fcebd402d787f41495004c216872259 /home/abot/p25/ids/rules/p25.rules
+INFO sha256 54d528e3f905c49bafd081900eceb728151148040830d5ee67ccc8ccd2fb254b /home/abot/p25/ids/rules/disabled-sids.txt
+BLOCK RESULT: PASS

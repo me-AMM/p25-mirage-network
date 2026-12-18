@@ -1,0 +1,495 @@
+﻿##### B00-local-inventory.ps1
+EPOCH=1797620936
+--- host time / elevation
+2026-12-18T21:08:56.6114592+02:00
+powershell elevated: False
+RAM free/total MB: 4267/15583
+C: free GB: 89
+--- running VMs
+Total running VMs: 3
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\FreeBSD version 10 and earlier 64-bit\FreeBSD version 10 and earlier 64-bit.vmx
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\mirage\mirage.vmx
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\pc17\pc17.vmx
+--- vmx pfsense
+displayName = "pfsense"
+numvcpus = "2"
+memsize = "2048"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "custom"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:16:00:01"
+ethernet2.virtualDev = "e1000"
+ethernet2.connectionType = "pvn"
+ethernet2.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet2.addressType = "static"
+ethernet2.address = "00:50:56:12:00:01"
+ethernet3.virtualDev = "e1000"
+ethernet3.connectionType = "pvn"
+ethernet3.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 03"
+ethernet3.addressType = "static"
+ethernet3.address = "00:50:56:13:00:01"
+ethernet4.virtualDev = "e1000"
+ethernet4.connectionType = "pvn"
+ethernet4.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 04"
+ethernet4.addressType = "static"
+ethernet4.address = "00:50:56:14:00:01"
+ethernet5.virtualDev = "e1000"
+ethernet5.connectionType = "pvn"
+ethernet5.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 05"
+ethernet5.addressType = "static"
+ethernet5.address = "00:50:56:15:00:01"
+ethernet6.virtualDev = "e1000"
+ethernet6.connectionType = "pvn"
+ethernet6.addressType = "static"
+ethernet6.address = "00:50:56:11:00:01"
+ethernet1.present = "TRUE"
+ethernet0.present = "TRUE"
+ethernet6.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 01"
+ethernet6.present = "TRUE"
+ethernet4.present = "TRUE"
+ethernet3.present = "TRUE"
+ethernet5.present = "TRUE"
+ethernet2.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:07:5f:8a"
+ethernet1.vnet = "VMnet10"
+snapshots:
+Total snapshots: 0
+--- vmx mirage
+displayName = "mirage"
+numvcpus = "6"
+memsize = "4096"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:0c:e6:77"
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "pvn"
+ethernet1.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:12:00:0a"
+ethernet1.startConnected = "TRUE"
+ethernet2.present = "TRUE"
+ethernet2.virtualDev = "e1000"
+ethernet2.connectionType = "pvn"
+ethernet2.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 03"
+ethernet2.addressType = "static"
+ethernet2.address = "00:50:56:13:00:0a"
+ethernet2.startConnected = "TRUE"
+ethernet3.present = "TRUE"
+ethernet3.virtualDev = "e1000"
+ethernet3.connectionType = "pvn"
+ethernet3.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 04"
+ethernet3.addressType = "static"
+ethernet3.address = "00:50:56:14:00:0a"
+ethernet3.startConnected = "TRUE"
+ethernet4.present = "TRUE"
+ethernet4.virtualDev = "e1000"
+ethernet4.connectionType = "pvn"
+ethernet4.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 05"
+ethernet4.addressType = "static"
+ethernet4.address = "00:50:56:15:00:0a"
+ethernet4.startConnected = "TRUE"
+ethernet5.connectionType = "custom"
+ethernet5.addressType = "generated"
+ethernet5.vnet = "VMnet10"
+ethernet5.virtualDev = "e1000"
+ethernet5.present = "TRUE"
+ethernet5.generatedAddress = "00:0c:29:0c:e6:a9"
+snapshots:
+Total snapshots: 1
+phase 0 done
+--- vmx pc17
+displayName = "pc17"
+memsize = "256"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:88:8f:72"
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "pvn"
+ethernet1.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:12:00:11"
+ethernet1.startConnected = "TRUE"
+snapshots:
+Total snapshots: 1
+base install
+--- vmx kali
+displayName = "kali"
+numvcpus = "4"
+memsize = "2048"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:55:96:f8"
+snapshots:
+Total snapshots: 0
+--- host VMware adapters
+VMware Network Adapter VMnet2  192.168.77.1/24
+VMware Network Adapter VMnet10  10.99.0.2/24
+VMware Network Adapter VMnet8  192.168.96.1/24
+VMware Network Adapter VMnet1  192.168.167.1/24
+--- routes to lab nets
+        10.99.0.0    255.255.255.0         On-link         10.99.0.2    291
+        10.99.0.2  255.255.255.255         On-link         10.99.0.2    291
+      10.99.0.255  255.255.255.255         On-link         10.99.0.2    291
+        224.0.0.0        240.0.0.0         On-link         10.99.0.2    291
+  255.255.255.255  255.255.255.255         On-link         10.99.0.2    291
+--- tcp/22 from this PC
+10.99.0.1        open
+10.99.0.10       open
+192.168.96.134   open
+10.10.1.17       no
+--- ssh client / keys
+ssh : OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B00-local-inventory.ps1:39 char:1
++ ssh -V 2>&1
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenSSH_for_Win... LibreSSL 3.8.2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+True
+BLOCK RESULT: DONE
+##### B01-pfsense-inventory.sh
+EPOCH=1797620942
+--- version
+2.9.2-RELEASE
+FreeBSD 16.0-CURRENT
+--- resources
+ 7:09PM  up  1:05, 1 user, load averages: 0.10, 0.15, 0.15
+RAM bytes: 2084032512
+pfSense/ROOT/default/cf     15G    484K     15G     0%    /cf
+pfSense/ROOT/default        16G    956M     15G     6%    /
+--- interfaces (kernel)
+em0: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:0c:29:07:5f:8a
+	inet 192.168.96.131 netmask 0xffffff00 broadcast 192.168.96.255
+em1: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:16:00:01
+	inet 10.99.0.1 netmask 0xffffff00 broadcast 10.99.0.255
+em2: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:12:00:01
+	inet 10.10.1.1 netmask 0xffffff00 broadcast 10.10.1.255
+em3: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:13:00:01
+	inet 10.10.2.1 netmask 0xffffff00 broadcast 10.10.2.255
+em4: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:14:00:01
+	inet 10.10.3.1 netmask 0xffffff00 broadcast 10.10.3.255
+em5: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:15:00:01
+	inet 10.10.9.1 netmask 0xffffff00 broadcast 10.10.9.255
+em6: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:11:00:01
+	inet 10.66.0.1 netmask 0xffffff00 broadcast 10.66.0.255
+enc0: flags=0 metric 0 mtu 1536
+lo0: flags=1008049<UP,LOOPBACK,RUNNING,MULTICAST,LOWER_UP> metric 0 mtu 16384
+	inet 127.0.0.1 netmask 0x0
+pflog0: flags=100<PROMISC> metric 0 mtu 33152
+pfsync0: flags=0 metric 0 mtu 1500
+--- interface map (config.xml)
+		<wan>
+			<if>em0</if>
+			<descr><![CDATA[WAN]]></descr>
+			<ipaddr>dhcp</ipaddr>
+			<subnet></subnet>
+		<lan>
+			<lan></lan>
+			<if>em1</if>
+			<ipaddr>10.99.0.1</ipaddr>
+			<subnet>24</subnet>
+		<opt1>
+			<if>em2</if>
+			<descr><![CDATA[OPT1]]></descr>
+			<ipaddr>10.10.1.1</ipaddr>
+			<subnet>24</subnet>
+		<opt2>
+			<if>em3</if>
+			<descr><![CDATA[OPT2]]></descr>
+			<ipaddr>10.10.2.1</ipaddr>
+			<subnet>24</subnet>
+		<opt3>
+			<if>em4</if>
+			<descr><![CDATA[OPT3]]></descr>
+			<ipaddr>10.10.3.1</ipaddr>
+			<subnet>24</subnet>
+		<opt4>
+			<if>em5</if>
+			<descr><![CDATA[OPT4]]></descr>
+			<ipaddr>10.10.9.1</ipaddr>
+			<subnet>24</subnet>
+		<opt5>
+			<if>em6</if>
+			<descr><![CDATA[OPT5]]></descr>
+			<ipaddr>10.66.0.1</ipaddr>
+			<subnet>24</subnet>
+--- counts in config
+aliases: 0  nat rules: 0  filter rules: 2
+--- descr/name lines (first 40)
+			<name>all</name>
+			<name>admins</name>
+			<name>admin</name>
+			<descr><![CDATA[System Administrator]]></descr>
+			<descr><![CDATA[WAN]]></descr>
+			<descr><![CDATA[OPT1]]></descr>
+			<descr><![CDATA[OPT2]]></descr>
+			<descr><![CDATA[OPT3]]></descr>
+			<descr><![CDATA[OPT4]]></descr>
+			<descr><![CDATA[OPT5]]></descr>
+			<descr><![CDATA[Default allow LAN to any rule]]></descr>
+			<descr><![CDATA[Default allow LAN IPv6 to any rule]]></descr>
+			<name>WAN_DHCP</name>
+			<descr><![CDATA[Interface WAN_DHCP Gateway]]></descr>
+			<name>WAN_DHCP6</name>
+			<descr><![CDATA[Interface WAN_DHCP6 Gateway]]></descr>
+		<descr><![CDATA[GUI default (6b04f0aa95520)]]></descr>
+			<name>System Patches</name>
+			<descr><![CDATA[A package to apply and maintain custom system patches.]]></descr>
+			<name>Patches</name>
+--- pf
+Status: Enabled for 0 days 01:04:44           Debug: Urgent
+
+Interface Stats for em1               IPv4             IPv6
+  Bytes In                           47751                0
+rules loaded:      116
+LAN__NETWORK
+OPT1__NETWORK
+OPT2__NETWORK
+OPT3__NETWORK
+OPT4__NETWORK
+OPT5__NETWORK
+WAN__NETWORK
+_nat64reserved_
+bogons
+bogonsv6
+snort2c
+sshguard
+tonatsubnets
+virusprot
+--- time
+Fri Dec 18 19:09:02 UTC 2026
+     remote           refid      st t when poll reach   delay   offset  jitter
+==============================================================================
+ 2.pfsense.pool. .POOL.          16 p    -   64    0    0.000   +0.000   0.000
+*196.10.99.182   .GPS.            1 u   84  128  377  201.913   +7.117   3.365
++196.10.98.182   .GPS.            1 u   92  128  373  216.145   +8.971   4.321
+-196.10.54.58    183.3.52.101     2 u   38  256  377  203.501   -0.216   4.758
+--- packages
+libevent-2.1.12                API for executing callback functions on events or timeouts
+lua-resty-core-0.1.32          New FFI-based Lua API for OpenResty NGINX Lua modules
+pcsc-lite-2.5.1,2              Middleware library to access a smart card using SCard API (PC/SC)
+pfSense-pkg-System_Patches-2.3.6_1 pfSense package System_Patches
+--- internet from WAN
+1 packets transmitted, 1 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 53.823/53.823/53.823/0.000 ms
+fetch: https://pkg.pfsense.org/: Address family for host not supported
+WARN pkg server NOT reachable
+--- sshd
+root    sshd       72849  7 tcp4  *:22                  *:*                  
+BLOCK RESULT: DONE
+/tmp/p25_B01-pfsense-inventory.sh: 
+: not found
+##### B02-mirage-inventory.sh
+EPOCH=1797620944
+--- os
+Ubuntu 26.04.1 LTS
+7.0.0-44-generic
+--- cpu/ram/disk
+6
+Mem:            3350         656        2121           1         799        2694
+/dev/mapper/ubuntu--vg-ubuntu--lv   23G  6.9G   15G  32% /
+--- sudo
+sudo: passwordless OK
+--- interfaces
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.96.130/24 metric 100 fe80::20c:29ff:fe0c:e677/64 
+zone1            UP             
+zone2            UP             
+zone3            UP             
+twins            UP             
+ens41            UP             10.99.0.10/24 fe80::20c:29ff:fe0c:e6a9/64 
+docker0          DOWN           172.17.0.1/16 
+lo 00:00:00:00:00:00
+ens33 00:0c:29:0c:e6:77
+zone1 00:50:56:12:00:0a
+zone2 00:50:56:13:00:0a
+zone3 00:50:56:14:00:0a
+twins 00:50:56:15:00:0a
+ens41 00:0c:29:0c:e6:a9
+docker0 f2:f6:82:1c:12:3c
+--- routes
+default via 192.168.96.2 dev ens33 proto dhcp src 192.168.96.130 metric 100 
+10.99.0.0/24 dev ens41 proto kernel scope link src 10.99.0.10 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+192.168.96.0/24 dev ens33 proto kernel scope link src 192.168.96.130 metric 100 
+192.168.96.2 dev ens33 proto dhcp scope link src 192.168.96.130 metric 100 
+--- netplan
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    ens33:
+      dhcp4: true
+      dhcp6: true
+      match:
+        macaddress: 00:0c:29:0c:e6:77
+      set-name: ens33
+  version: 2
+network:
+  version: 2
+  ethernets:
+    admin0:
+      match:
+        macaddress: "00:0c:29:0c:e6:a9"
+      dhcp4: false
+      dhcp6: false
+      addresses: [10.99.0.10/24]
+# Mirage: zone cards of the Ubuntu server (matched by the fixed MACs set in the .vmx).
+# They carry only Docker macvlan containers: no address, no IPv6 link-local, so the host
+# itself is invisible on every zone. Promiscuous mode is set by mirage-promisc.service.
+network:
+  version: 2
+  ethernets:
+    zone1:
+      match: {macaddress: "00:50:56:12:00:0a"}
+      set-name: zone1
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    zone2:
+      match: {macaddress: "00:50:56:13:00:0a"}
+      set-name: zone2
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    zone3:
+      match: {macaddress: "00:50:56:14:00:0a"}
+      set-name: zone3
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    twins:
+      match: {macaddress: "00:50:56:15:00:0a"}
+      set-name: twins
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+--- docker
+Docker version 29.10.1, build c48360f
+server=29.10.1 cgroup=2 runtimes=io.containerd.runc.v2 runc runsc 
+botlab-device:latest 20.5MB
+nginx:alpine 103MB
+cowrie/cowrie:latest 402MB
+postgres:17-alpine 424MB
+python:3.13-alpine 70.5MB
+alpine:3.20 12.2MB
+NETWORK ID     NAME      DRIVER    SCOPE
+942257aea463   bridge    bridge    local
+03ff6b421529   host      host      local
+79ce9500871c   none      null      local
+--- tools
+runsc: /usr/bin/runsc
+python3: /usr/bin/python3
+pip3: missing
+git: /usr/bin/git
+curl: /usr/bin/curl
+nft: /usr/sbin/nft
+iptables: /usr/sbin/iptables
+chronyc: /usr/bin/chronyc
+suricata: missing
+psql: missing
+Python 3.14.4
+--- services
+ssh=active
+docker=active
+chrony=active
+systemd-timesyncd=inactive
+--- listening
+0.0.0.0:22
+127.0.0.53%lo:53
+127.0.0.54:53
+[::]:22
+--- time sync
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+--- internet
+docker registry http 401
+--- home
+botlab-export
+BLOCK RESULT: DONE
+/tmp/p25_B02-mirage-inventory.sh: line 26: $'\r': command not found
+##### B03-pc17-inventory.sh
+EPOCH=1797620947
+--- os
+3.24.4
+6.18.65-0-virt
+pc-17
+--- ram/disk
+Mem:            184         105          34           0          45          72
+/dev/sda3                 1.2G     60.5M      1.0G   5% /
+--- doas
+doas: nopass OK
+--- interfaces
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+    inet 127.0.0.1/8 scope host lo
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
+    link/ether 00:0c:29:88:8f:72 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.96.134/24 brd 192.168.96.255 scope global eth0
+3: eth1: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN qlen 1000
+    link/ether 00:50:56:12:00:11 brd ff:ff:ff:ff:ff:ff
+--- routes
+default via 192.168.96.2 dev eth0  metric 202 
+192.168.96.0/24 dev eth0 scope link  src 192.168.96.134 
+--- /etc/network/interfaces
+auto lo
+iface lo inet loopback
+iface lo inet6 loopback
+
+auto eth0
+iface eth0 inet dhcp
+iface eth0 inet6 auto
+
+--- dns
+search localdomain
+nameserver 192.168.96.2
+--- services
+Runlevel: default
+ sshd                                                              [  started  ]
+ crond                                                             [  started  ]
+ acpid                                                             [  started  ]
+ ntpd                                                              [  started  ]
+Dynamic Runlevel: hotplugged
+Dynamic Runlevel: needed/wanted
+ sysfs                                                             [  started  ]
+ fsck                                                              [  started  ]
+ root                                                              [  started  ]
+ localmount                                                        [  started  ]
+Dynamic Runlevel: manual
+--- packages (world)
+alpine-base busybox-mdev-openrc doas e2fsprogs linux-firmware-none linux-virt openssh openssl syslinux 
+--- tools
+nc: /usr/bin/nc
+curl: missing
+wget: /usr/bin/wget
+python3: missing
+psql: missing
+ssh: /usr/bin/ssh
+--- internet
+apk mirror reachable
+--- user
+uid=1002(pc17) gid=1002(pc17) groups=10(wheel),1002(pc17)
+BLOCK RESULT: DONE
+/tmp/p25_B03-pc17-inventory.sh: line 18: 
+: not found

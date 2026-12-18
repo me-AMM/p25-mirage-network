@@ -1,0 +1,7 @@
+﻿##### B32a-snapshots.ps1
+INFO C: free GB: 79
+Error: A snapshot with the name already exists
+GATE snapshot pfsense: FAIL
+Error: A snapshot with the name already exists
+GATE snapshot mirage: FAIL
+BLOCK RESULT: FAIL

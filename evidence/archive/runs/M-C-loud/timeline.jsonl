@@ -1,0 +1,24 @@
+{"event": "touch", "src": "10.10.1.17", "decoy": "d3-32", "dport": 22, "touch_ts": 1797624736.123661, "alarm_delay_s": 0.046, "first": true, "profile": "C", "protected": false, "t": 1797624736.1699848}
+{"event": "quarantine", "src": "10.10.1.17", "ok": true, "server_drop": true, "touch_to_quarantine_s": 0.067, "touch_to_server_cut_s": 0.108, "pfctl_s": 0.021, "t": 1797624736.2320402}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-101", "dport": 22, "touch_ts": 1797624736.215255, "alarm_delay_s": 0.017, "first": false, "profile": "C", "protected": false, "t": 1797624736.2322447}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-103", "dport": 22, "touch_ts": 1797624736.218047, "alarm_delay_s": 0.014, "first": false, "profile": "C", "protected": false, "t": 1797624736.2323544}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-112", "dport": 445, "touch_ts": 1797624736.1183524, "alarm_delay_s": 0.114, "first": false, "profile": "C", "protected": false, "t": 1797624736.2324412}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-112", "dport": 3389, "touch_ts": 1797624736.216013, "alarm_delay_s": 0.017, "first": false, "profile": "C", "protected": false, "t": 1797624736.2326586}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-111", "dport": 22, "touch_ts": 1797624736.2138164, "alarm_delay_s": 0.019, "first": false, "profile": "C", "protected": false, "t": 1797624736.232752}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-105", "dport": 445, "touch_ts": 1797624736.1185725, "alarm_delay_s": 0.114, "first": false, "profile": "C", "protected": false, "t": 1797624736.232831}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-105", "dport": 80, "touch_ts": 1797624736.2119966, "alarm_delay_s": 0.021, "first": false, "profile": "C", "protected": false, "t": 1797624736.2328894}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d3-33", "dport": 445, "touch_ts": 1797624736.106469, "alarm_delay_s": 0.126, "first": false, "profile": "C", "protected": false, "t": 1797624736.232961}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d3-33", "dport": 22, "touch_ts": 1797624736.2125454, "alarm_delay_s": 0.02, "first": false, "profile": "C", "protected": false, "t": 1797624736.233014}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-110", "dport": 80, "touch_ts": 1797624736.2085624, "alarm_delay_s": 0.025, "first": false, "profile": "C", "protected": false, "t": 1797624736.2330828}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-104", "dport": 80, "touch_ts": 1797624736.2086265, "alarm_delay_s": 0.025, "first": false, "profile": "C", "protected": false, "t": 1797624736.2331514}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-104", "dport": 22, "touch_ts": 1797624736.210894, "alarm_delay_s": 0.022, "first": false, "profile": "C", "protected": false, "t": 1797624736.2332022}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-109", "dport": 22, "touch_ts": 1797624736.2069414, "alarm_delay_s": 0.026, "first": false, "profile": "C", "protected": false, "t": 1797624736.233269}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-107", "dport": 80, "touch_ts": 1797624736.1177263, "alarm_delay_s": 0.116, "first": false, "profile": "C", "protected": false, "t": 1797624736.233335}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-108", "dport": 445, "touch_ts": 1797624736.1189535, "alarm_delay_s": 0.114, "first": false, "profile": "C", "protected": false, "t": 1797624736.2334023}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-106", "dport": 22, "touch_ts": 1797624736.2131793, "alarm_delay_s": 0.02, "first": false, "profile": "C", "protected": false, "t": 1797624736.2335737}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-106", "dport": 3389, "touch_ts": 1797624736.218155, "alarm_delay_s": 0.016, "first": false, "profile": "C", "protected": false, "t": 1797624736.2337034}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-102", "dport": 22, "touch_ts": 1797624736.218146, "alarm_delay_s": 0.117, "first": false, "profile": "C", "protected": false, "t": 1797624736.3348901}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d3-31", "dport": 22, "touch_ts": 1797624736.2118, "alarm_delay_s": 0.123, "first": false, "profile": "C", "protected": false, "t": 1797624736.335016}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-102", "dport": 22, "touch_ts": 1797624737.846206, "alarm_delay_s": 0.02, "first": false, "profile": "C", "protected": false, "t": 1797624737.866729}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-101", "dport": 22, "touch_ts": 1797624737.821564, "alarm_delay_s": 0.045, "first": false, "profile": "C", "protected": false, "t": 1797624737.8670034}
+{"event": "touch", "src": "10.10.1.17", "decoy": "d2-103", "dport": 22, "touch_ts": 1797624737.868326, "alarm_delay_s": 0.1, "first": false, "profile": "C", "protected": false, "t": 1797624737.9679604}

@@ -1,0 +1,23 @@
+﻿EPOCH=1797623253
+started d2-101 10.10.2.101 cowrie (runsc)
+started d2-102 10.10.2.102 cowrie (runsc)
+started d2-103 10.10.2.103 cowrie (runsc)
+started d2-104 10.10.2.104 shallow ports 22,80
+started d2-105 10.10.2.105 shallow ports 80,445
+started d2-106 10.10.2.106 shallow ports 22,3389
+started d2-107 10.10.2.107 shallow ports 80,8080
+started d2-108 10.10.2.108 shallow ports 445,139
+started d2-109 10.10.2.109 shallow ports 22,5900
+started d2-110 10.10.2.110 shallow ports 80,443
+started d2-111 10.10.2.111 shallow ports 3306,22
+started d2-112 10.10.2.112 shallow ports 445,3389
+started d3-31 10.10.3.31 cowrie (runsc)
+started d3-32 10.10.3.32 cowrie (runsc)
+started d3-33 10.10.3.33 shallow ports 22,445
+GATE 15 decoys running: PASS
+--- banner + touch-log test (client container 10.10.2.250 on Zone2)
+
+SSH-2.0-OpenSSH_8.9p1 Ubuntu-3
+GATE cowrie touch logged: PASS
+GATE shallow touch logged: PASS
+BLOCK RESULT: PASS

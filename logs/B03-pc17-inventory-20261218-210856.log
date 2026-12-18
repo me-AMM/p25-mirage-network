@@ -1,0 +1,62 @@
+﻿EPOCH=1797620947
+--- os
+3.24.4
+6.18.65-0-virt
+pc-17
+--- ram/disk
+Mem:            184         105          34           0          45          72
+/dev/sda3                 1.2G     60.5M      1.0G   5% /
+--- doas
+doas: nopass OK
+--- interfaces
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+    inet 127.0.0.1/8 scope host lo
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP qlen 1000
+    link/ether 00:0c:29:88:8f:72 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.96.134/24 brd 192.168.96.255 scope global eth0
+3: eth1: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN qlen 1000
+    link/ether 00:50:56:12:00:11 brd ff:ff:ff:ff:ff:ff
+--- routes
+default via 192.168.96.2 dev eth0  metric 202 
+192.168.96.0/24 dev eth0 scope link  src 192.168.96.134 
+--- /etc/network/interfaces
+auto lo
+iface lo inet loopback
+iface lo inet6 loopback
+
+auto eth0
+iface eth0 inet dhcp
+iface eth0 inet6 auto
+
+--- dns
+search localdomain
+nameserver 192.168.96.2
+--- services
+Runlevel: default
+ sshd                                                              [  started  ]
+ crond                                                             [  started  ]
+ acpid                                                             [  started  ]
+ ntpd                                                              [  started  ]
+Dynamic Runlevel: hotplugged
+Dynamic Runlevel: needed/wanted
+ sysfs                                                             [  started  ]
+ fsck                                                              [  started  ]
+ root                                                              [  started  ]
+ localmount                                                        [  started  ]
+Dynamic Runlevel: manual
+--- packages (world)
+alpine-base busybox-mdev-openrc doas e2fsprogs linux-firmware-none linux-virt openssh openssl syslinux 
+--- tools
+nc: /usr/bin/nc
+curl: missing
+wget: /usr/bin/wget
+python3: missing
+psql: missing
+ssh: /usr/bin/ssh
+--- internet
+apk mirror reachable
+--- user
+uid=1002(pc17) gid=1002(pc17) groups=10(wheel),1002(pc17)
+BLOCK RESULT: DONE
+/tmp/p25_B03-pc17-inventory.sh: line 18: 
+: not found

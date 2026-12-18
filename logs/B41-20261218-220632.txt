@@ -1,0 +1,29 @@
+﻿##### B41-trial-C-loud.ps1
+RUN trial-C-loud  setup=C  style=loud
+Set-Content : The process cannot access the file 'C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\evidence\runs\trial-C-loud\pc17-artifacts.txt' because it 
+is being used by another process.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:58 char:132
++ ... dump.txt' | Set-Content -Encoding ascii (Join-Path $dir 'pc17-artifac ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Set-Content], IOException
+    + FullyQualifiedErrorId : System.IO.IOException,Microsoft.PowerShell.Commands.SetContentCommand
+ 
+
+
+run                   : trial-C-loud
+setup                 : C
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.008
+quarantined           : True
+touch_to_quarantine_s : 0.028
+real_file_access      : False
+twin_access           : True
+attack_seconds        : 4.5
+
+
+
+
+quarantined=True real_file_access=False twin_access=True touch_to_quarantine_s=0.028
+GATE trial C-loud (O2 and O3): PASS
+BLOCK RESULT: PASS

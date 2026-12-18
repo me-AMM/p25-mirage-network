@@ -1,0 +1,10 @@
+﻿##### B14-pfsense-policy.sh
+EPOCH=1797622921
+<pre style="white-space: pre-wrap;">PHP ERROR: Type: 1, File: /tmp/p25_pf.php, Line: 4, Message: Uncaught Error: Call to undefined function parse_config() in /tmp/p25_pf.php:4
+Stack trace:
+#0 {main}
+  thrown</pre>p25 rules=0  rdr-to-twin=0  decoy table entries=0
+--- table persistence test (does a controller-added entry survive a filter reload?)
+INFO persistence: entry SURVIVED reload
+GATE pfsense policy: FAIL (rules=0 rdr=0 decoys=0, need >=5 / >=1 / 15)
+BLOCK RESULT: FAIL

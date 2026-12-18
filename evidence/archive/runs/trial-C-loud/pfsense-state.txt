@@ -1,0 +1,4 @@
+QUARANTINE table:
+   10.10.1.17
+
+states from pc-17: 568

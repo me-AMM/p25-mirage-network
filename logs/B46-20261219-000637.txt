@@ -1,0 +1,5 @@
+﻿##### B46-snapshot-hardened.ps1
+INFO C: free GB: 73
+GATE snapshot pfsense: PASS
+GATE snapshot mirage: PASS
+BLOCK RESULT: PASS

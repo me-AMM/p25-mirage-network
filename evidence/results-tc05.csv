@@ -1,0 +1,6 @@
+"run","setup","style","decoy_touched","alarm_delay_s","quarantined","touch_to_quarantine_s","real_file_access","twin_access","attack_seconds","first_sensor","ids_alerts"
+"TC05-C-loud-1","C","loud","True","0.027","True","0.145","False","True","4.7","ids:2500003:10.10.3.21","4"
+"TC05-C-loud-2","C","loud","True","0.005","True","0.053","False","True","4.6","d2-101","4"
+"TC05-C-loud-3","C","loud","True","0.006","True","0.061","False","True","4.6","ids:2500001:10.10.3.32","4"
+"TC05-C-loud-4","C","loud","True","0.042","True","0.102","False","True","4.6","d2-112","4"
+"TC05-C-loud-5","C","loud","True","0.022","True","0.123","False","True","4.6","ids:2500001:10.10.3.31","4"

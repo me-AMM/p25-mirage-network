@@ -1,0 +1,132 @@
+# Nmap 7.99 scan initiated Fri Dec 18 20:11:31 2026 as: nmap -sT -Pn -n -T4 --max-retries 1 --host-timeout 10s -p 22,80,445,3389,5432 -oG /tmp/loud-scan.gnmap 10.10.2.96-127 10.10.3.16-47
+Host: 10.10.2.96 ()	Status: Up
+Host: 10.10.2.96 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.97 ()	Status: Up
+Host: 10.10.2.97 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.98 ()	Status: Up
+Host: 10.10.2.98 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.99 ()	Status: Up
+Host: 10.10.2.99 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.100 ()	Status: Up
+Host: 10.10.2.100 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.101 ()	Status: Up
+Host: 10.10.2.101 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.102 ()	Status: Up
+Host: 10.10.2.102 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.103 ()	Status: Up
+Host: 10.10.2.103 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.104 ()	Status: Up
+Host: 10.10.2.104 ()	Ports: 22/open/tcp//ssh///, 80/open/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.105 ()	Status: Up
+Host: 10.10.2.105 ()	Ports: 22/closed/tcp//ssh///, 80/open/tcp//http///, 445/open/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.106 ()	Status: Up
+Host: 10.10.2.106 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/open/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.107 ()	Status: Up
+Host: 10.10.2.107 ()	Ports: 22/closed/tcp//ssh///, 80/open/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.108 ()	Status: Up
+Host: 10.10.2.108 ()	Ports: 22/closed/tcp//ssh///, 80/closed/tcp//http///, 445/open/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.109 ()	Status: Up
+Host: 10.10.2.109 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.110 ()	Status: Up
+Host: 10.10.2.110 ()	Ports: 22/closed/tcp//ssh///, 80/open/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.111 ()	Status: Up
+Host: 10.10.2.111 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.112 ()	Status: Up
+Host: 10.10.2.112 ()	Ports: 22/closed/tcp//ssh///, 80/closed/tcp//http///, 445/open/tcp//microsoft-ds///, 3389/open/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.2.113 ()	Status: Up
+Host: 10.10.2.113 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.114 ()	Status: Up
+Host: 10.10.2.114 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.115 ()	Status: Up
+Host: 10.10.2.115 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.116 ()	Status: Up
+Host: 10.10.2.116 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.117 ()	Status: Up
+Host: 10.10.2.117 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.118 ()	Status: Up
+Host: 10.10.2.118 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.119 ()	Status: Up
+Host: 10.10.2.119 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.120 ()	Status: Up
+Host: 10.10.2.120 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.121 ()	Status: Up
+Host: 10.10.2.121 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.122 ()	Status: Up
+Host: 10.10.2.122 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.123 ()	Status: Up
+Host: 10.10.2.123 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.124 ()	Status: Up
+Host: 10.10.2.124 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.125 ()	Status: Up
+Host: 10.10.2.125 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.126 ()	Status: Up
+Host: 10.10.2.126 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.2.127 ()	Status: Up
+Host: 10.10.2.127 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.16 ()	Status: Up
+Host: 10.10.3.16 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.17 ()	Status: Up
+Host: 10.10.3.17 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.18 ()	Status: Up
+Host: 10.10.3.18 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.19 ()	Status: Up
+Host: 10.10.3.19 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.20 ()	Status: Up
+Host: 10.10.3.20 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/open/tcp//postgresql///
+Host: 10.10.3.21 ()	Status: Up
+Host: 10.10.3.21 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.22 ()	Status: Up
+Host: 10.10.3.22 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.23 ()	Status: Up
+Host: 10.10.3.23 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.24 ()	Status: Up
+Host: 10.10.3.24 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.25 ()	Status: Up
+Host: 10.10.3.25 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.26 ()	Status: Up
+Host: 10.10.3.26 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.27 ()	Status: Up
+Host: 10.10.3.27 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.28 ()	Status: Up
+Host: 10.10.3.28 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.29 ()	Status: Up
+Host: 10.10.3.29 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.30 ()	Status: Up
+Host: 10.10.3.30 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.31 ()	Status: Up
+Host: 10.10.3.31 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.3.32 ()	Status: Up
+Host: 10.10.3.32 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/closed/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.3.33 ()	Status: Up
+Host: 10.10.3.33 ()	Ports: 22/open/tcp//ssh///, 80/closed/tcp//http///, 445/open/tcp//microsoft-ds///, 3389/closed/tcp//ms-wbt-server///, 5432/closed/tcp//postgresql///
+Host: 10.10.3.34 ()	Status: Up
+Host: 10.10.3.34 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.35 ()	Status: Up
+Host: 10.10.3.35 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.36 ()	Status: Up
+Host: 10.10.3.36 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.37 ()	Status: Up
+Host: 10.10.3.37 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.38 ()	Status: Up
+Host: 10.10.3.38 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.39 ()	Status: Up
+Host: 10.10.3.39 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.40 ()	Status: Up
+Host: 10.10.3.40 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.41 ()	Status: Up
+Host: 10.10.3.41 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.42 ()	Status: Up
+Host: 10.10.3.42 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.43 ()	Status: Up
+Host: 10.10.3.43 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.44 ()	Status: Up
+Host: 10.10.3.44 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.45 ()	Status: Up
+Host: 10.10.3.45 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.46 ()	Status: Up
+Host: 10.10.3.46 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+Host: 10.10.3.47 ()	Status: Up
+Host: 10.10.3.47 ()	Ports: 22/filtered/tcp//ssh///, 80/filtered/tcp//http///, 445/filtered/tcp//microsoft-ds///, 3389/filtered/tcp//ms-wbt-server///, 5432/filtered/tcp//postgresql///
+# Nmap done at Fri Dec 18 20:11:33 2026 -- 64 IP addresses (64 hosts up) scanned in 2.24 seconds
+---
+60 /tmp/attack-dump.txt

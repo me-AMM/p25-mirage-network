@@ -1,0 +1,8 @@
+﻿##### B56-pf-log-outside.sh
+EPOCH=1797637302
+PHP_OK
+INFO p25 rules logging=7  em6 p25 rules=3  em6 quarantine block=1
+INFO block drop in log quick on em6 inet from <QUARANTINE> to any label "id=1797637303" label "tags=user_rule" label "descr=P
+INFO pass in log quick on em6 inet from <OPT5__NETWORK> to <DECOYS> flags S/SA keep state (if-bound) label "id=1797637304" la
+INFO pass in log quick on em6 inet proto tcp from <OPT5__NETWORK> to 10.10.1.17 port = ssh flags S/SA keep state (if-bound) l
+BLOCK RESULT: PASS

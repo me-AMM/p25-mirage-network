@@ -1,0 +1,8 @@
+# never commit: secrets, pfSense config.xml backups (password hashes), editor/backup files
+secrets/
+backups/
+*.bak-*
+*.env
+.env*
+*.key
+id_*

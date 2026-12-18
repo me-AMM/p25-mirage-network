@@ -1,0 +1,5 @@
+2026-12-18T23:51:39.014463662Z 2026-12-18 23:51:39.013 UTC 10.10.1.17(60598) [unknown]@[unknown] LOG:  connection received: host=10.10.1.17 port=60598
+2026-12-18T23:51:39.030877053Z 2026-12-18 23:51:39.030 UTC 10.10.1.17(60598) hrapp@hr LOG:  connection authenticated: identity="hrapp" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2026-12-18T23:51:39.030918651Z 2026-12-18 23:51:39.030 UTC 10.10.1.17(60598) hrapp@hr LOG:  connection authorized: user=hrapp database=hr application_name=psql
+2026-12-18T23:51:39.038344231Z 2026-12-18 23:51:39.037 UTC 10.10.1.17(60598) hrapp@hr LOG:  statement: SELECT * FROM salaries
+2026-12-18T23:51:39.044067283Z 2026-12-18 23:51:39.043 UTC 10.10.1.17(60598) hrapp@hr LOG:  disconnection: session time: 0:00:00.031 user=hrapp database=hr host=10.10.1.17 port=60598

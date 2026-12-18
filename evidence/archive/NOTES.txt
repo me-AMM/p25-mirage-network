@@ -1,0 +1,7 @@
+Superseded or invalid runs, kept for transparency. Final results: evidence\results-v7.csv (after the freeze).
+results.csv   v1: before the IDS (first trial rows included).
+results-v2    after Suricata (B32-B37).
+results-v3    exposed a bug in B48 (duplicate filter survived reset -> C-quiet not quarantined); fixed by B49.
+results-v4    cut off: the PC hung.
+results-v5    INVALID: the PC lost its lab routes, pc-17 was unreachable (all attacks 8 s).
+results-v6    valid, before the freeze (NAT cards still attached).

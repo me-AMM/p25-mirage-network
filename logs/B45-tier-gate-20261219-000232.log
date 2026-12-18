@@ -1,0 +1,38 @@
+﻿EPOCH=1797631352
+Cannot convert value "error: unexpected argument '- ' found System.Management.Automation.RemoteException   tip: to 
+pass '- ' as a value, use '-- - ' System.Management.Automation.RemoteException Usage: wc [OPTION]... [FILE]... 
+System.Management.Automation.RemoteException For more information, try '--help'." to type "System.Int32". Error: 
+"Input string was not in a correct format."
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B45-tier-gate.ps1:12 char:16
++ ... ction N0(){ [int](("" + (M 'sudo -n cat ~/p25/evidence/timeline.jsonl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvalidCastFromStringToInteger
+ 
+INFO T5 touches=0 tiers= sensor= quarantined=False
+GATE T5: FAIL
+Cannot convert value "error: unexpected argument '- ' found System.Management.Automation.RemoteException   tip: to 
+pass '- ' as a value, use '-- - ' System.Management.Automation.RemoteException Usage: wc [OPTION]... [FILE]... 
+System.Management.Automation.RemoteException For more information, try '--help'." to type "System.Int32". Error: 
+"Input string was not in a correct format."
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B45-tier-gate.ps1:12 char:16
++ ... ction N0(){ [int](("" + (M 'sudo -n cat ~/p25/evidence/timeline.jsonl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvalidCastFromStringToInteger
+ 
+INFO T6 sensors= quarantined=False
+GATE T6: FAIL
+Cannot convert value "error: unexpected argument '- ' found System.Management.Automation.RemoteException   tip: to 
+pass '- ' as a value, use '-- - ' System.Management.Automation.RemoteException Usage: wc [OPTION]... [FILE]... 
+System.Management.Automation.RemoteException For more information, try '--help'." to type "System.Int32". Error: 
+"Input string was not in a correct format."
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B45-tier-gate.ps1:12 char:16
++ ... ction N0(){ [int](("" + (M 'sudo -n cat ~/p25/evidence/timeline.jsonl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [], RuntimeException
+    + FullyQualifiedErrorId : InvalidCastFromStringToInteger
+ 
+INFO T7 auto_release=False still_quarantined=False
+GATE T7: FAIL
+BLOCK RESULT: FAIL

@@ -1,0 +1,14 @@
+{
+    "run":  "TC05-C-loud-2",
+    "setup":  "C",
+    "style":  "loud",
+    "decoy_touched":  true,
+    "alarm_delay_s":  0.005,
+    "quarantined":  true,
+    "touch_to_quarantine_s":  0.053,
+    "real_file_access":  false,
+    "twin_access":  true,
+    "attack_seconds":  4.6,
+    "first_sensor":  "d2-101",
+    "ids_alerts":  4
+}

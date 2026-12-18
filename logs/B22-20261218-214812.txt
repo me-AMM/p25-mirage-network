@@ -1,0 +1,15 @@
+﻿##### B22-pc17-breadcrumbs-o1.ps1
+EPOCH=1797623292
+ssh.exe : Warning: Permanently added '10.10.1.17' (ED25519) to the list of known hosts.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B22-pc17-breadcrumbs-o1.ps1:26 char:30
++ ...  "`r","") | & ssh @opt $pc "tr -d '\r' > /tmp/p25_b22.sh; sh /tmp/p25 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: Perman...of known hosts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/usr/bin/psql
+10.10.0.0/16 via 10.10.1.1 dev eth1 
+10.66.0.0/24 via 10.10.1.1 dev eth1 
+GATE O1 real route pc-17 -> hr-db (60 rows read): PASS
+GATE hr-db log shows source 10.10.1.17 (5 lines): PASS
+BLOCK RESULT: PASS

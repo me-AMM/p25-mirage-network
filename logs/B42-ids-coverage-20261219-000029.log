@@ -1,0 +1,7 @@
+﻿EPOCH=1797631231
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+INFO rules total 285
+GATE suricata engine started (5 NICs): PASS
+INFO ifaces zone1=? zone2=? zone3=? twins=? outside=? 
+INFO ids mem 123.1MiB / 768MiB
+BLOCK RESULT: PASS

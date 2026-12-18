@@ -1,0 +1,8 @@
+﻿EPOCH=1797623122
+started hr-db 10.10.3.20
+started twin-hr-db 10.10.9.20
+GATE hr-db has 60 synthetic rows: PASS
+GATE twin-hr-db has 60 synthetic rows: PASS
+GATE hr-db reachable over Zone3 network: PASS
+GATE twin reachable over Twins network: PASS
+BLOCK RESULT: PASS

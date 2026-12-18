@@ -1,0 +1,132 @@
+﻿EPOCH=1797620944
+--- os
+Ubuntu 26.04.1 LTS
+7.0.0-44-generic
+--- cpu/ram/disk
+6
+Mem:            3350         656        2121           1         799        2694
+/dev/mapper/ubuntu--vg-ubuntu--lv   23G  6.9G   15G  32% /
+--- sudo
+sudo: passwordless OK
+--- interfaces
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             192.168.96.130/24 metric 100 fe80::20c:29ff:fe0c:e677/64 
+zone1            UP             
+zone2            UP             
+zone3            UP             
+twins            UP             
+ens41            UP             10.99.0.10/24 fe80::20c:29ff:fe0c:e6a9/64 
+docker0          DOWN           172.17.0.1/16 
+lo 00:00:00:00:00:00
+ens33 00:0c:29:0c:e6:77
+zone1 00:50:56:12:00:0a
+zone2 00:50:56:13:00:0a
+zone3 00:50:56:14:00:0a
+twins 00:50:56:15:00:0a
+ens41 00:0c:29:0c:e6:a9
+docker0 f2:f6:82:1c:12:3c
+--- routes
+default via 192.168.96.2 dev ens33 proto dhcp src 192.168.96.130 metric 100 
+10.99.0.0/24 dev ens41 proto kernel scope link src 10.99.0.10 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+192.168.96.0/24 dev ens33 proto kernel scope link src 192.168.96.130 metric 100 
+192.168.96.2 dev ens33 proto dhcp scope link src 192.168.96.130 metric 100 
+--- netplan
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    ens33:
+      dhcp4: true
+      dhcp6: true
+      match:
+        macaddress: 00:0c:29:0c:e6:77
+      set-name: ens33
+  version: 2
+network:
+  version: 2
+  ethernets:
+    admin0:
+      match:
+        macaddress: "00:0c:29:0c:e6:a9"
+      dhcp4: false
+      dhcp6: false
+      addresses: [10.99.0.10/24]
+# Mirage: zone cards of the Ubuntu server (matched by the fixed MACs set in the .vmx).
+# They carry only Docker macvlan containers: no address, no IPv6 link-local, so the host
+# itself is invisible on every zone. Promiscuous mode is set by mirage-promisc.service.
+network:
+  version: 2
+  ethernets:
+    zone1:
+      match: {macaddress: "00:50:56:12:00:0a"}
+      set-name: zone1
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    zone2:
+      match: {macaddress: "00:50:56:13:00:0a"}
+      set-name: zone2
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    zone3:
+      match: {macaddress: "00:50:56:14:00:0a"}
+      set-name: zone3
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+    twins:
+      match: {macaddress: "00:50:56:15:00:0a"}
+      set-name: twins
+      dhcp4: false
+      dhcp6: false
+      accept-ra: false
+      link-local: []
+--- docker
+Docker version 29.10.1, build c48360f
+server=29.10.1 cgroup=2 runtimes=io.containerd.runc.v2 runc runsc 
+botlab-device:latest 20.5MB
+nginx:alpine 103MB
+cowrie/cowrie:latest 402MB
+postgres:17-alpine 424MB
+python:3.13-alpine 70.5MB
+alpine:3.20 12.2MB
+NETWORK ID     NAME      DRIVER    SCOPE
+942257aea463   bridge    bridge    local
+03ff6b421529   host      host      local
+79ce9500871c   none      null      local
+--- tools
+runsc: /usr/bin/runsc
+python3: /usr/bin/python3
+pip3: missing
+git: /usr/bin/git
+curl: /usr/bin/curl
+nft: /usr/sbin/nft
+iptables: /usr/sbin/iptables
+chronyc: /usr/bin/chronyc
+suricata: missing
+psql: missing
+Python 3.14.4
+--- services
+ssh=active
+docker=active
+chrony=active
+systemd-timesyncd=inactive
+--- listening
+0.0.0.0:22
+127.0.0.53%lo:53
+127.0.0.54:53
+[::]:22
+--- time sync
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+--- internet
+docker registry http 401
+--- home
+botlab-export
+BLOCK RESULT: DONE
+/tmp/p25_B02-mirage-inventory.sh: line 26: $'\r': command not found

@@ -1,0 +1,10 @@
+﻿EPOCH=1797632045
+GATE dashboard compiles: PASS
+GATE service active: PASS
+GATE no token -> 401: PASS
+GATE api state with token: PASS (profile C, 15 decoys, controller active)
+INFO listening 10.99.0.10:2017
+GATE token saved to p25\secrets\dashboard.env: PASS
+GATE page reachable from PC: PASS (200)
+GATE pc-17 cannot reach dashboard: PASS
+BLOCK RESULT: PASS

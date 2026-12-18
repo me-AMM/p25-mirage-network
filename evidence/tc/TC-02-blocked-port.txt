@@ -1,0 +1,4 @@
+TC-02 command: nc -w 3 10.10.3.20 22  (port 22 on the real server is not allowed from the office)
+result: DENIED
+pfSense block log:
+Dec 18 23:42:54 pfSense filterlog[35800]: 1,6,,1000000103,em2,match,block,in,4,0x0,,64,31966,0,DF,6,tcp,60,10.10.1.17,10.10.3.20,37357,22,0,S,3672308200,,64240,,mss;sackOK;TS;nop;wscale

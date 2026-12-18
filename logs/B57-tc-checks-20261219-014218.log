@@ -1,0 +1,7 @@
+﻿EPOCH=1797637339
+GATE TC-01 allowed service reachable + logged: PASS
+GATE TC-02 blocked port denied + logged: PASS
+GATE TC-04 baseline 0 alerts/0 touches/0 quarantines: PASS
+INFO TC-05 runs=5 quarantined=5 real_safe+twin=5 alarm_s min/mean/max=0.005/0.02/0.042 touch_to_q_s min/mean/max=0.053/0.097/0.145
+GATE TC-05 5/5 consistent: PASS
+BLOCK RESULT: PASS

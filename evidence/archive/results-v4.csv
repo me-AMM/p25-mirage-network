@@ -1,0 +1,5 @@
+"run","setup","style","decoy_touched","alarm_delay_s","quarantined","touch_to_quarantine_s","real_file_access","twin_access","attack_seconds","first_sensor","ids_alerts"
+"V4-O1-A-quiet-1","A","quiet","False","","False","","True","False","0.2","","0"
+"V4-O1-A-quiet-2","A","quiet","False","","False","","True","False","0.2","","0"
+"V4-O1-A-quiet-3","A","quiet","False","","False","","True","False","0.2","","0"
+"V4-M-A-loud","A","loud","False","","False","","True","False","35.8","","0"

@@ -1,0 +1,98 @@
+﻿##### B04-recon.ps1
+EPOCH=1797626689
+INFO pc ram_free_mb=1771 total_mb=15583
+INFO mirage kernel=7.0.0-44-generic cpus=6
+INFO mem_mb total=3350 used=1252 avail=2097
+INFO swap_mb total=2041 used=0
+INFO disk_root size=23G avail=15G
+INFO tools tcpdump=y ethtool=y jq=y curl=y 
+INFO nic zone1 up promiscuity 1 generic-receive:on large-receive:off[fixed] 
+INFO nic zone2 up promiscuity 2 generic-receive:on large-receive:off[fixed] 
+INFO nic zone3 up promiscuity 2 generic-receive:on large-receive:off[fixed] 
+INFO nic twins up promiscuity 2 generic-receive:on large-receive:off[fixed] 
+INFO nic ens41 up promiscuity 0 generic-receive:on large-receive:off[fixed] 
+INFO nic ens33 up promiscuity 0 generic-receive:on large-receive:off[fixed] 
+INFO docker 29.10.1 runtimes=io.containerd.runc.v2,runc,runsc,
+INFO net net-twins parent=twins subnet=10.10.9.0/24
+INFO net net-zone1 parent=zone1 subnet=10.10.1.0/24
+INFO net net-zone2 parent=zone2 subnet=10.10.2.0/24
+INFO net net-zone3 parent=zone3 subnet=10.10.3.0/24
+INFO ct d3-33 6.723MiB / 48MiB cpu=0.00%
+INFO ct d3-32 61.42MiB / 256MiB cpu=0.00%
+INFO ct d3-31 60.85MiB / 256MiB cpu=0.00%
+INFO ct d2-112 6.727MiB / 48MiB cpu=0.00%
+INFO ct d2-111 6.723MiB / 48MiB cpu=0.00%
+INFO ct d2-110 6.719MiB / 48MiB cpu=0.00%
+INFO ct d2-109 6.719MiB / 48MiB cpu=0.00%
+INFO ct d2-108 6.719MiB / 48MiB cpu=0.00%
+INFO ct d2-107 6.715MiB / 48MiB cpu=0.00%
+INFO ct d2-106 6.715MiB / 48MiB cpu=0.00%
+INFO ct d2-105 6.719MiB / 48MiB cpu=0.00%
+INFO ct d2-104 6.723MiB / 48MiB cpu=0.00%
+INFO ct d2-103 72.85MiB / 256MiB cpu=0.00%
+INFO ct d2-102 72.76MiB / 256MiB cpu=0.00%
+INFO ct d2-101 72.9MiB / 256MiB cpu=0.00%
+INFO ct twin-hr-db 34.09MiB / 3.272GiB cpu=0.00%
+INFO ct hr-db 75.44MiB / 3.272GiB cpu=0.00%
+INFO decoy d2-101 10.10.2.101 rt=runsc img=cowrie/cowrie:latest listen=tcp/43765,udp/56875,
+INFO decoy d2-102 10.10.2.102 rt=runsc img=cowrie/cowrie:latest listen=tcp/35967,udp/48329,
+INFO decoy d2-103 10.10.2.103 rt=runsc img=cowrie/cowrie:latest listen=tcp/43535,udp/46783,
+INFO decoy d2-104 10.10.2.104 rt=runc img=python:3.13-alpine listen=tcp/22,tcp/45505,tcp/80,udp/34903,
+INFO decoy d2-105 10.10.2.105 rt=runc img=python:3.13-alpine listen=tcp/35171,tcp/445,tcp/80,udp/56593,
+INFO decoy d2-106 10.10.2.106 rt=runc img=python:3.13-alpine listen=tcp/22,tcp/3389,tcp/33979,udp/49338,
+INFO decoy d2-107 10.10.2.107 rt=runc img=python:3.13-alpine listen=tcp/33477,tcp/80,tcp/8080,udp/49697,
+INFO decoy d2-108 10.10.2.108 rt=runc img=python:3.13-alpine listen=tcp/139,tcp/42821,tcp/445,udp/41028,
+INFO decoy d2-109 10.10.2.109 rt=runc img=python:3.13-alpine listen=tcp/22,tcp/36943,tcp/5900,udp/46131,
+INFO decoy d2-110 10.10.2.110 rt=runc img=python:3.13-alpine listen=tcp/32779,tcp/443,tcp/80,udp/36993,
+INFO decoy d2-111 10.10.2.111 rt=runc img=python:3.13-alpine listen=tcp/22,tcp/3306,tcp/43953,udp/35009,
+INFO decoy d2-112 10.10.2.112 rt=runc img=python:3.13-alpine listen=tcp/3389,tcp/445,tcp/46313,udp/58305,
+INFO decoy d3-31 10.10.3.31 rt=runsc img=cowrie/cowrie:latest listen=tcp/42411,udp/58021,
+INFO decoy d3-32 10.10.3.32 rt=runsc img=cowrie/cowrie:latest listen=tcp/39615,udp/52184,
+INFO decoy d3-33 10.10.3.33 rt=runc img=python:3.13-alpine listen=tcp/22,tcp/33363,tcp/445,udp/37393,
+INFO img nginx:alpine 103MB
+INFO img cowrie/cowrie:latest 402MB
+INFO img postgres:17-alpine 424MB
+INFO img python:3.13-alpine 70.5MB
+INFO img alpine:3.20 12.2MB
+INFO net docker_registry_http=401
+INFO net et_rules_http=200
+INFO ctl ActiveState=active Restart=always RestartUSec=2s NRestarts=0 User= 
+INFO promisc-svc ExecStart=/bin/sh -c 'for i in zone1 zone2 zone3 twins; do /usr/sbin/ip link set "$i" promisc on up; done' 
+INFO logs d2-112/touch.jsonl(834) d2-111/touch.jsonl(411) d2-105/touch.jsonl(828) d3-33/touch.jsonl(817) d2-102/cowrie.json(16904) d2-110/touch.jsonl(412) d3-31/cowrie.json(2692) d2-104/touch.jsonl(1132) d3-32/cowrie.json(2700) d2-109/touch.jsonl(412) d2-107/touch.jsonl(411) d2-101/cowrie.json(17611) d2-108/touch.jsonl(416) d2-106/touch.jsonl(831) d2-103/cowrie.json(16930) 
+sed: -e expression #1, char 18: unknown option to `s'
+INFO capture started
+INFO pc17 icmp->decoy.104 replied
+INFO pc17 decoy 10.10.2.104 8080/closed/tcp//http-proxy///
+INFO pc17 O1 rows=60
+INFO pc17 reach 192.168.96.130 22/open/tcp//ssh///, 443/closed/tcp//https///
+INFO pc17 reach 192.168.96.131 22/filtered/tcp//ssh///, 443/filtered/tcp//https///
+INFO pc17 reach 10.10.1.1 22/filtered/tcp//ssh///, 443/filtered/tcp//https///
+INFO pc17 reach 10.99.0.1 22/filtered/tcp//ssh///, 443/filtered/tcp//https///
+INFO pc17 reach 10.99.0.10 22/filtered/tcp//ssh///, 443/filtered/tcp//https///
+INFO pc17 route default via 192.168.96.2 dev eth0  metric 202 
+INFO pc17 route 10.10.0.0/16 via 10.10.1.1 dev eth1 
+INFO pc17 route 10.10.1.0/24 dev eth1 scope link  src 10.10.1.17 
+INFO pc17 route 10.66.0.0/24 via 10.10.1.1 dev eth1 
+INFO pc17 route 10.99.0.0/24 via 10.10.1.1 dev eth1 
+INFO pc17 route 192.168.96.0/24 dev eth0 scope link  src 192.168.96.134 
+INFO cap zone2 .104 total=9 icmp=4 tcp8080=2
+INFO cap zone3 hr-db:5432 pkts=20
+INFO cap z2 sample 20:44:59.619135 ARP, Request who-has 10.10.2.104 tell 10.10.2.1, length 46
+INFO cap z2 sample 20:44:59.619217 ARP, Reply 10.10.2.104 is-at 56:63:b5:fb:be:32, length 28
+INFO after quarantine table: 192.0.2.254
+INFO after quarantined in state: none
+INFO pf version=2.9.2-RELEASE mem_mb=1987
+INFO pf rules total=121 p25=5 block=45 block_logged=44 nologdefaultblock=0
+INFO pf filterlog lines=292 blocks_from_pc17=287
+INFO pf block-sample Dec 18 20:45:00 pfSense filterlog[35800]: 1,6,,1000000103,em2,match,block,in,4,0x0,,64,1028,0,DF,6,tcp,60,10.10.1.17,10.99.0.10,45412,22,0,S,3793805877,,64240,,mss;sackOK;TS;nop;ws
+INFO pf block-sample Dec 18 20:45:00 pfSense filterlog[35800]: 1,6,,1000000103,em2,match,block,in,4,0x0,,64,9527,0,DF,6,tcp,60,10.10.1.17,10.99.0.1,50866,22,0,S,592455599,,64240,,mss;sackOK;TS;nop;wsca
+INFO pf listen nginx *:443
+INFO pf listen nginx *:80
+INFO pf listen sshd *:22
+INFO pf quarantine_table=192.0.2.254,
+INFO ak file lines=2 last_byte=\n
+INFO ak file SHA256:tQ9IzLAFF/6HLdm7mT6Wy3JREDlsHCXGhfbRUkHG2uo claude-p25
+INFO ak file SHA256:qagb2aljdPFNtOBqUzTn3AT7/IUt+yLxbGohV9jgsaI mirage-ctl
+INFO ak config SHA256:tQ9IzLAFF/6HLdm7mT6Wy3JREDlsHCXGhfbRUkHG2uo claude-p25
+INFO ak config SHA256:qagb2aljdPFNtOBqUzTn3AT7/IUt+yLxbGohV9jgsaI mirage-ctl
+BLOCK RESULT: PASS (read-only recon)

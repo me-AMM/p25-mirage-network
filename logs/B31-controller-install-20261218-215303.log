@@ -1,0 +1,16 @@
+﻿EPOCH=1797623585
+--- controller -> pfSense ssh as root
+GATE controller ssh to pfSense: PASS
+GATE service active: PASS
+{"event": "profile", "profile": "C", "t": 1797623589.2966444}
+profile C
+--- smoke test: 10.10.2.251 touches decoy 10.10.2.104
+touch_to_quarantine_s=0.108 touch_to_server_cut_s=0.143 ok=True
+GATE O2 smoke (<=5 s): PASS
+profile: C | pfSense ssh: ok
+decoys running: 15 / 15 | hr-db: True | twin: True
+quarantine table: 10.10.2.251
+quarantined in state: 10.10.2.251
+{"event": "release", "src": "10.10.2.251", "t": 1797623592.98091}
+reset done; timeline archived
+BLOCK RESULT: PASS

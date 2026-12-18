@@ -1,0 +1,4 @@
+profile: B | pfSense ssh: ok
+decoys running: 15 / 15 | hr-db: True | twin: True
+quarantine table: (empty)
+quarantined in state: none

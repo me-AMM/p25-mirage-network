@@ -1,0 +1,7 @@
+﻿##### B11-pc17-zone1.sh
+EPOCH=1797621930
+    inet 10.10.1.17/24 scope global eth1
+10.10.1.0/24 dev eth1 scope link  src 10.10.1.17 
+10.99.0.0/24 via 10.10.1.1 dev eth1 
+GATE pc17 eth1 10.10.1.17: PASS
+BLOCK RESULT: PASS

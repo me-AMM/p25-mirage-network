@@ -1,0 +1,17 @@
+﻿EPOCH=1797623480
+--- controller -> pfSense ssh as root
+GATE controller ssh to pfSense: FAIL (admin@10.99.0.1: Permission denied (publickey,password,keyboard-interactive).
+)
+GATE service active: PASS
+{"event": "profile", "profile": "C", "t": 1797623483.9227035}
+profile C
+--- smoke test: 10.10.2.251 touches decoy 10.10.2.104
+touch_to_quarantine_s=0.05 touch_to_server_cut_s=0.089 ok=False
+GATE O2 smoke: FAIL
+profile: C | pfSense ssh: FAIL
+decoys running: 15 / 15 | hr-db: True | twin: True
+quarantine table: (empty)
+quarantined in state: none
+{"event": "release", "src": "10.10.2.251", "t": 1797623487.6718774}
+reset done; timeline archived
+BLOCK RESULT: FAIL

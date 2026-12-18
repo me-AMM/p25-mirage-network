@@ -1,0 +1,58 @@
+# /etc/systemd/system/mirage-controller.service
+[Unit]
+Description=Mirage controller
+After=docker.service network-online.target
+[Service]
+ExecStart=/usr/bin/python3 /home/abot/p25/controller/mirage.py daemon
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/mirage-dash.service
+[Unit]
+Description=Mirage IT dashboard (Admin net 10.99.0.10:2017)
+After=network-online.target mirage-controller.service
+[Service]
+ExecStart=/usr/bin/python3 /home/abot/p25/dashboard/dash.py
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/mirage-promisc.service
+[Unit]
+Description=Mirage: promiscuous mode on the zone cards (needed for Docker macvlan)
+After=network-online.target
+Wants=network-online.target
+Before=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'for i in zone1 zone2 zone3 twins outside; do /usr/sbin/ip link set "$i" promisc on up; done'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/p25-ids-nic.service
+[Unit]
+Description=P25 IDS NIC tuning (GRO off on sniffed NICs)
+After=mirage-promisc.service network-online.target
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c "for i in zone1 zone2 zone3 twins outside; do /usr/sbin/ethtool -K $$i gro off; done"
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/p25-nat-guard.service
+[Unit]
+Description=P25 drop NEW inbound on NAT card ens33
+After=network-online.target docker.service
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c "for t in iptables ip6tables; do $$t -C INPUT -i ens33 -m conntrack --ctstate NEW -j DROP 2>/dev/null || $$t -I INPUT 1 -i ens33 -m conntrack --ctstate NEW -j DROP; done"
+[Install]
+WantedBy=multi-user.target

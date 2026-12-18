@@ -1,0 +1,7 @@
+loud: sweep zones 2 and 3
+loud: poke ssh servers
+admin@10.10.2.101: Permission denied (publickey,password).
+admin@10.10.2.102: Permission denied (publickey,password).
+admin@10.10.2.103: Permission denied (publickey,password).
+loud: go for the database
+dump_lines=60

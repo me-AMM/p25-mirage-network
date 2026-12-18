@@ -1,0 +1,2 @@
+{"event": "touch", "src": "10.10.1.17", "decoy": "ids:2500002:10.10.3.20", "dport": 5432, "touch_ts": 1797629306.813803, "alarm_delay_s": 0.023, "first": true, "profile": "C", "protected": false, "t": 1797629306.836609}
+{"event": "quarantine", "src": "10.10.1.17", "ok": true, "server_drop": true, "touch_to_quarantine_s": 0.039, "touch_to_server_cut_s": 0.068, "pfctl_s": 0.016, "t": 1797629306.8825889}

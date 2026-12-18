@@ -1,0 +1,9 @@
+﻿EPOCH=1797623758
+Executing busybox-1.37.0-r31.trigger
+OK: 93.6 MiB in 71 packages
+Mem:            184         109          20           0          55          68
+/usr/bin/nmap
+Nmap version 7.99 ( https://nmap.org )
+/usr/bin/psql
+GATE attack tools on pc-17: PASS
+BLOCK RESULT: PASS

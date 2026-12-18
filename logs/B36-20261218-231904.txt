@@ -1,0 +1,5 @@
+﻿##### B36-nat-guard.sh
+EPOCH=1797628746
+GATE ens33 inbound NEW dropped: PASS
+GATE mirage outbound still works: PASS
+BLOCK RESULT: PASS

@@ -1,0 +1,2 @@
+{"event": "touch", "tier": "quarantine", "src": "10.10.1.17", "decoy": "ids:2500002:10.10.3.20", "dport": 5432, "touch_ts": 1797638103.345776, "alarm_delay_s": 0.085, "first": true, "profile": "B", "protected": false, "t": 1797638103.431064}
+{"event": "touch", "tier": "dup", "src": "10.10.1.17", "decoy": "ids:2500002:10.10.3.20", "dport": 5432, "touch_ts": 1797638103.346362, "alarm_delay_s": 0.085, "first": false, "profile": "B", "protected": false, "t": 1797638103.431615}

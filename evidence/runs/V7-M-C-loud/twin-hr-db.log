@@ -1,0 +1,7 @@
+2026-12-18T23:55:42.747841311Z 2026-12-18 23:55:42.747 UTC 10.10.1.17(47890) [unknown]@[unknown] LOG:  connection received: host=10.10.1.17 port=47890
+2026-12-18T23:55:42.747893909Z 2026-12-18 23:55:42.747 UTC 10.10.1.17(47890) [unknown]@[unknown] LOG:  could not receive data from client: Connection reset by peer
+2026-12-18T23:55:45.553359849Z 2026-12-18 23:55:45.551 UTC 10.10.1.17(47898) [unknown]@[unknown] LOG:  connection received: host=10.10.1.17 port=47898
+2026-12-18T23:55:45.568103712Z 2026-12-18 23:55:45.567 UTC 10.10.1.17(47898) hrapp@hr LOG:  connection authenticated: identity="hrapp" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:128)
+2026-12-18T23:55:45.568143610Z 2026-12-18 23:55:45.567 UTC 10.10.1.17(47898) hrapp@hr LOG:  connection authorized: user=hrapp database=hr application_name=psql
+2026-12-18T23:55:45.576614545Z 2026-12-18 23:55:45.576 UTC 10.10.1.17(47898) hrapp@hr LOG:  statement: SELECT * FROM salaries
+2026-12-18T23:55:45.583513746Z 2026-12-18 23:55:45.582 UTC 10.10.1.17(47898) hrapp@hr LOG:  disconnection: session time: 0:00:00.033 user=hrapp database=hr host=10.10.1.17 port=47898

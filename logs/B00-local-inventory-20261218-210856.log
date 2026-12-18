@@ -1,0 +1,159 @@
+﻿EPOCH=1797620936
+--- host time / elevation
+2026-12-18T21:08:56.6114592+02:00
+powershell elevated: False
+RAM free/total MB: 4267/15583
+C: free GB: 89
+--- running VMs
+Total running VMs: 3
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\FreeBSD version 10 and earlier 64-bit\FreeBSD version 10 and earlier 64-bit.vmx
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\mirage\mirage.vmx
+C:\Users\xahme\Desktop\Backup\Documents\Virtual Machines\pc17\pc17.vmx
+--- vmx pfsense
+displayName = "pfsense"
+numvcpus = "2"
+memsize = "2048"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "custom"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:16:00:01"
+ethernet2.virtualDev = "e1000"
+ethernet2.connectionType = "pvn"
+ethernet2.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet2.addressType = "static"
+ethernet2.address = "00:50:56:12:00:01"
+ethernet3.virtualDev = "e1000"
+ethernet3.connectionType = "pvn"
+ethernet3.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 03"
+ethernet3.addressType = "static"
+ethernet3.address = "00:50:56:13:00:01"
+ethernet4.virtualDev = "e1000"
+ethernet4.connectionType = "pvn"
+ethernet4.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 04"
+ethernet4.addressType = "static"
+ethernet4.address = "00:50:56:14:00:01"
+ethernet5.virtualDev = "e1000"
+ethernet5.connectionType = "pvn"
+ethernet5.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 05"
+ethernet5.addressType = "static"
+ethernet5.address = "00:50:56:15:00:01"
+ethernet6.virtualDev = "e1000"
+ethernet6.connectionType = "pvn"
+ethernet6.addressType = "static"
+ethernet6.address = "00:50:56:11:00:01"
+ethernet1.present = "TRUE"
+ethernet0.present = "TRUE"
+ethernet6.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 01"
+ethernet6.present = "TRUE"
+ethernet4.present = "TRUE"
+ethernet3.present = "TRUE"
+ethernet5.present = "TRUE"
+ethernet2.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:07:5f:8a"
+ethernet1.vnet = "VMnet10"
+snapshots:
+Total snapshots: 0
+--- vmx mirage
+displayName = "mirage"
+numvcpus = "6"
+memsize = "4096"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:0c:e6:77"
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "pvn"
+ethernet1.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:12:00:0a"
+ethernet1.startConnected = "TRUE"
+ethernet2.present = "TRUE"
+ethernet2.virtualDev = "e1000"
+ethernet2.connectionType = "pvn"
+ethernet2.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 03"
+ethernet2.addressType = "static"
+ethernet2.address = "00:50:56:13:00:0a"
+ethernet2.startConnected = "TRUE"
+ethernet3.present = "TRUE"
+ethernet3.virtualDev = "e1000"
+ethernet3.connectionType = "pvn"
+ethernet3.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 04"
+ethernet3.addressType = "static"
+ethernet3.address = "00:50:56:14:00:0a"
+ethernet3.startConnected = "TRUE"
+ethernet4.present = "TRUE"
+ethernet4.virtualDev = "e1000"
+ethernet4.connectionType = "pvn"
+ethernet4.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 05"
+ethernet4.addressType = "static"
+ethernet4.address = "00:50:56:15:00:0a"
+ethernet4.startConnected = "TRUE"
+ethernet5.connectionType = "custom"
+ethernet5.addressType = "generated"
+ethernet5.vnet = "VMnet10"
+ethernet5.virtualDev = "e1000"
+ethernet5.present = "TRUE"
+ethernet5.generatedAddress = "00:0c:29:0c:e6:a9"
+snapshots:
+Total snapshots: 1
+phase 0 done
+--- vmx pc17
+displayName = "pc17"
+memsize = "256"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:88:8f:72"
+ethernet1.present = "TRUE"
+ethernet1.virtualDev = "e1000"
+ethernet1.connectionType = "pvn"
+ethernet1.pvnID = "52 4d 49 52 41 47 45 00-00 00 00 00 00 00 00 02"
+ethernet1.addressType = "static"
+ethernet1.address = "00:50:56:12:00:11"
+ethernet1.startConnected = "TRUE"
+snapshots:
+Total snapshots: 1
+base install
+--- vmx kali
+displayName = "kali"
+numvcpus = "4"
+memsize = "2048"
+ethernet0.connectionType = "nat"
+ethernet0.addressType = "generated"
+ethernet0.virtualDev = "e1000"
+ethernet0.present = "TRUE"
+ethernet0.generatedAddress = "00:0c:29:55:96:f8"
+snapshots:
+Total snapshots: 0
+--- host VMware adapters
+VMware Network Adapter VMnet2  192.168.77.1/24
+VMware Network Adapter VMnet10  10.99.0.2/24
+VMware Network Adapter VMnet8  192.168.96.1/24
+VMware Network Adapter VMnet1  192.168.167.1/24
+--- routes to lab nets
+        10.99.0.0    255.255.255.0         On-link         10.99.0.2    291
+        10.99.0.2  255.255.255.255         On-link         10.99.0.2    291
+      10.99.0.255  255.255.255.255         On-link         10.99.0.2    291
+        224.0.0.0        240.0.0.0         On-link         10.99.0.2    291
+  255.255.255.255  255.255.255.255         On-link         10.99.0.2    291
+--- tcp/22 from this PC
+10.99.0.1        open
+10.99.0.10       open
+192.168.96.134   open
+10.10.1.17       no
+--- ssh client / keys
+ssh : OpenSSH_for_Windows_9.5p2, LibreSSL 3.8.2
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B00-local-inventory.ps1:39 char:1
++ ssh -V 2>&1
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenSSH_for_Win... LibreSSL 3.8.2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+True
+BLOCK RESULT: DONE

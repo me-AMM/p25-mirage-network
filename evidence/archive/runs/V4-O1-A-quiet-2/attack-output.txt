@@ -1,0 +1,2 @@
+quiet: use the stored credentials, touch nothing else
+dump_lines=60

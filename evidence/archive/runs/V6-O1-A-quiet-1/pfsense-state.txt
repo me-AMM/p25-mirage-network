@@ -1,0 +1,3 @@
+QUARANTINE table:
+
+states from pc-17: 12

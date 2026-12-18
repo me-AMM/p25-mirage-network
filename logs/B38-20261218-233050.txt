@@ -1,0 +1,5 @@
+﻿##### B38-snapshot-ids-working.ps1
+INFO C: free GB: 78
+GATE snapshot pfsense: PASS
+GATE snapshot mirage: PASS
+BLOCK RESULT: PASS

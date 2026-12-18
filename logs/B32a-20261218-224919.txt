@@ -1,0 +1,5 @@
+﻿##### B32a-snapshots.ps1
+INFO C: free GB: 83
+GATE snapshot pfsense: PASS
+GATE snapshot mirage: PASS
+BLOCK RESULT: PASS

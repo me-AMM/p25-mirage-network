@@ -1,0 +1,22 @@
+﻿##### B32-ids.sh
+EPOCH=1797627849
+--- pull jasonish/suricata:latest
+GATE image pulled: PASS
+INFO image size 683 MB
+INFO suricata version 8.0.9
+WARN ET rules missing, local rules only
+/tmp/p25_B32-ids.sh: line 22: rules/emerging-scan.rules: No such file or directory
+cat: rules/emerging-scan.rules: No such file or directory
+cp: cannot stat 'rules/emerging-scan.rules': No such file or directory
+INFO rules total 2
+GATE GRO off: PASS
+GATE suricata engine started: PASS
+INFO [1 - Suricata-Main] 2026-12-18 21:07:12 Info: detect: 1 rule files processed. 2 rules successfully loaded, 0 rules failed, 0 rules skipped
+INFO [1 - Suricata-Main] 2026-12-18 21:07:12 Info: detect: 2 signatures processed. 0 are IP-only rules, 1 are inspecting packet payload, 0 inspect application layer,
+INFO ids mem 78.36MiB / 768MiB
+--- controller patch: read eve.json alerts
+INFO controller already patched
+GATE controller compiles: PASS
+GATE controller active: PASS
+INFO profile profile: C | pfSense ssh: ok
+BLOCK RESULT: PASS

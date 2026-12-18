@@ -1,0 +1,15 @@
+TC-03 external scan from pc-17 after the freeze (NAT cards of pc-17 and mirage disconnected)
+eth0 link: 0
+ping 8.8.8.8: refused/unreachable
+Host: 8.8.8.8 ()	Status: Up
+Host: 8.8.8.8 ()	Ports: 53/filtered/tcp//domain///, 80/filtered/tcp//http///, 443/filtered/tcp//https///
+Host: 1.1.1.1 ()	Status: Up
+wget: bad address 'example.com'
+http example.com: refused/unreachable
+
+mirage ens33 carrier: 0
+mirage internet http=000
+mirage internet: unreachable
+
+pfSense: pass rules on Zone1 (em2) = 4; all point to lab addresses (10.10.x) - no rule lets Zone1 reach the internet.
+Scope: Kali (Outside) may only reach the decoys and pc-17:22; no real servers, no internet.

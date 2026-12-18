@@ -1,0 +1,13 @@
+﻿EPOCH=1797637766
+INFO eth0 link: 0
+INFO ping 8.8.8.8: refused/unreachable
+INFO Host: 8.8.8.8 ()	Status: Up
+INFO Host: 8.8.8.8 ()	Ports: 53/filtered/tcp//domain///, 80/filtered/tcp//http///, 443/filtered/tcp//https///
+INFO Host: 1.1.1.1 ()	Status: Up
+INFO wget: bad address 'example.com'
+INFO http example.com: refused/unreachable
+INFO mirage ens33 carrier: 0
+INFO mirage internet http=000
+INFO mirage internet: unreachable
+GATE TC-03 lab isolated, external scan refused: PASS
+BLOCK RESULT: PASS

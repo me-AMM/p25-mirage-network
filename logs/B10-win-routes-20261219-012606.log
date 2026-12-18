@@ -1,0 +1,2 @@
+﻿GATE elevated: FAIL - open PowerShell as Administrator and rerun
+BLOCK RESULT: FAIL (not admin)

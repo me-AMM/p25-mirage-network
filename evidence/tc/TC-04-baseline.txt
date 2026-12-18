@@ -1,0 +1,5 @@
+TC-04 baseline: 12 normal O1 queries from pc-17, one every 10 s (2 minutes), profile C
+IDS alerts during baseline: 0
+decoy/IDS touches in timeline: 0
+quarantines: 0
+Before tuning (B33 first run, 2026-12-18): ET sid 2010939 alerted on the same query and quarantined the user (false positive). Fixed by B34.

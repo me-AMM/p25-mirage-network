@@ -1,0 +1,238 @@
+﻿##### B59-final-runs-v7.ps1
+RUN V7-O1-A-quiet-1  setup=A  style=quiet
+Get-Content : Cannot find path 'C:\Users\xahme\Desktop\YEAR 
+2\cyber\mirage\p25\evidence\runs\V7-O1-A-quiet-1\ids-alerts.jsonl' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:70 char:151
++ ...  ids_alerts=@(Get-Content (Join-Path $dir 'ids-alerts.jsonl') | Where ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ds-alerts.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+
+run                   : V7-O1-A-quiet-1
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : 
+ids_alerts            : 0
+
+
+
+
+RUN V7-O1-A-quiet-2  setup=A  style=quiet
+Get-Content : Cannot find path 'C:\Users\xahme\Desktop\YEAR 
+2\cyber\mirage\p25\evidence\runs\V7-O1-A-quiet-2\ids-alerts.jsonl' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:70 char:151
++ ...  ids_alerts=@(Get-Content (Join-Path $dir 'ids-alerts.jsonl') | Where ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ds-alerts.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+
+run                   : V7-O1-A-quiet-2
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : 
+ids_alerts            : 0
+
+
+
+
+RUN V7-O1-A-quiet-3  setup=A  style=quiet
+Get-Content : Cannot find path 'C:\Users\xahme\Desktop\YEAR 
+2\cyber\mirage\p25\evidence\runs\V7-O1-A-quiet-3\ids-alerts.jsonl' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:70 char:151
++ ...  ids_alerts=@(Get-Content (Join-Path $dir 'ids-alerts.jsonl') | Where ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ds-alerts.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+
+run                   : V7-O1-A-quiet-3
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : 
+ids_alerts            : 0
+
+
+
+
+RUN V7-M-A-loud  setup=A  style=loud
+Get-Content : Cannot find path 'C:\Users\xahme\Desktop\YEAR 
+2\cyber\mirage\p25\evidence\runs\V7-M-A-loud\ids-alerts.jsonl' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:70 char:151
++ ...  ids_alerts=@(Get-Content (Join-Path $dir 'ids-alerts.jsonl') | Where ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ds-alerts.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+
+run                   : V7-M-A-loud
+setup                 : A
+style                 : loud
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 40.4
+first_sensor          : 
+ids_alerts            : 0
+
+
+
+
+RUN V7-M-A-quiet  setup=A  style=quiet
+Get-Content : Cannot find path 'C:\Users\xahme\Desktop\YEAR 
+2\cyber\mirage\p25\evidence\runs\V7-M-A-quiet\ids-alerts.jsonl' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:70 char:151
++ ...  ids_alerts=@(Get-Content (Join-Path $dir 'ids-alerts.jsonl') | Where ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ds-alerts.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+
+
+run                   : V7-M-A-quiet
+setup                 : A
+style                 : quiet
+decoy_touched         : False
+alarm_delay_s         : 
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : 
+ids_alerts            : 0
+
+
+
+
+RUN V7-M-B-loud  setup=B  style=loud
+
+
+run                   : V7-M-B-loud
+setup                 : B
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.045
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 4.9
+first_sensor          : ids:2500003:10.10.3.22
+ids_alerts            : 4
+
+
+
+
+RUN V7-M-B-quiet  setup=B  style=quiet
+
+
+run                   : V7-M-B-quiet
+setup                 : B
+style                 : quiet
+decoy_touched         : True
+alarm_delay_s         : 0.085
+quarantined           : False
+touch_to_quarantine_s : 
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : ids:2500002:10.10.3.20
+ids_alerts            : 2
+
+
+
+
+RUN V7-M-C-loud  setup=C  style=loud
+
+
+run                   : V7-M-C-loud
+setup                 : C
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.088
+quarantined           : True
+touch_to_quarantine_s : 0.131
+real_file_access      : False
+twin_access           : True
+attack_seconds        : 4.6
+first_sensor          : ids:2500003:10.10.3.25
+ids_alerts            : 4
+
+
+
+
+RUN V7-M-C-quiet  setup=C  style=quiet
+
+
+run                   : V7-M-C-quiet
+setup                 : C
+style                 : quiet
+decoy_touched         : True
+alarm_delay_s         : 0.103
+quarantined           : True
+touch_to_quarantine_s : 0.134
+real_file_access      : True
+twin_access           : False
+attack_seconds        : 0.2
+first_sensor          : ids:2500002:10.10.3.20
+ids_alerts            : 2
+
+
+
+
+O1 real route worked with no decoys: 3 / 3
+GATE O1 (3 of 3): PASS
+GATE O2 (quarantine <= 5 s, 0.131 s): PASS
+GATE O3 (redirected to twin, real file safe): PASS
+GATE O4 (6 measured runs recorded): PASS
+BLOCK RESULT: PASS
+
+run             setup style decoy_touched alarm_delay_s quarantined touch_to_quarantine_s real_file_access twin_access attack_seconds
+---             ----- ----- ------------- ------------- ----------- --------------------- ---------------- ----------- --------------
+V7-O1-A-quiet-1 A     quiet False                       False                             True             False       0.2           
+V7-O1-A-quiet-2 A     quiet False                       False                             True             False       0.2           
+V7-O1-A-quiet-3 A     quiet False                       False                             True             False       0.2           
+V7-M-A-loud     A     loud  False                       False                             True             False       40.4          
+V7-M-A-quiet    A     quiet False                       False                             True             False       0.2           
+V7-M-B-loud     B     loud  True          0.045         False                             True             False       4.9           
+V7-M-B-quiet    B     quiet True          0.085         False                             True             False       0.2           
+V7-M-C-loud     C     loud  True          0.088         True        0.131                 False            True        4.6           
+V7-M-C-quiet    C     quiet True          0.103         True        0.134                 True             False       0.2           
+
+
+

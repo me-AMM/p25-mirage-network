@@ -1,0 +1,8 @@
+﻿EPOCH=1797632168
+INFO T5 touches=2 tiers=alert,dup sensor=ids:2500003:10.10.1.1 quarantined=False
+GATE T5 ssh brute force alert-only: PASS
+INFO T6 sensors=d2-104,ids:2500001:10.10.2.104 quarantined=True
+GATE T6 gVisor decoy logs touch + quarantine: PASS
+INFO T7 auto_release=True still_quarantined=False
+GATE T7 auto-release: PASS
+BLOCK RESULT: PASS

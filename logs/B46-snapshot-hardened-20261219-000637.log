@@ -1,0 +1,4 @@
+﻿INFO C: free GB: 73
+GATE snapshot pfsense: PASS
+GATE snapshot mirage: PASS
+BLOCK RESULT: PASS

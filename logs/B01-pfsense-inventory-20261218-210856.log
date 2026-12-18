@@ -1,0 +1,138 @@
+﻿EPOCH=1797620942
+--- version
+2.9.2-RELEASE
+FreeBSD 16.0-CURRENT
+--- resources
+ 7:09PM  up  1:05, 1 user, load averages: 0.10, 0.15, 0.15
+RAM bytes: 2084032512
+pfSense/ROOT/default/cf     15G    484K     15G     0%    /cf
+pfSense/ROOT/default        16G    956M     15G     6%    /
+--- interfaces (kernel)
+em0: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:0c:29:07:5f:8a
+	inet 192.168.96.131 netmask 0xffffff00 broadcast 192.168.96.255
+em1: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:16:00:01
+	inet 10.99.0.1 netmask 0xffffff00 broadcast 10.99.0.255
+em2: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:12:00:01
+	inet 10.10.1.1 netmask 0xffffff00 broadcast 10.10.1.255
+em3: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:13:00:01
+	inet 10.10.2.1 netmask 0xffffff00 broadcast 10.10.2.255
+em4: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:14:00:01
+	inet 10.10.3.1 netmask 0xffffff00 broadcast 10.10.3.255
+em5: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:15:00:01
+	inet 10.10.9.1 netmask 0xffffff00 broadcast 10.10.9.255
+em6: flags=1008843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST,LOWER_UP> metric 0 mtu 1500
+	ether 00:50:56:11:00:01
+	inet 10.66.0.1 netmask 0xffffff00 broadcast 10.66.0.255
+enc0: flags=0 metric 0 mtu 1536
+lo0: flags=1008049<UP,LOOPBACK,RUNNING,MULTICAST,LOWER_UP> metric 0 mtu 16384
+	inet 127.0.0.1 netmask 0x0
+pflog0: flags=100<PROMISC> metric 0 mtu 33152
+pfsync0: flags=0 metric 0 mtu 1500
+--- interface map (config.xml)
+		<wan>
+			<if>em0</if>
+			<descr><![CDATA[WAN]]></descr>
+			<ipaddr>dhcp</ipaddr>
+			<subnet></subnet>
+		<lan>
+			<lan></lan>
+			<if>em1</if>
+			<ipaddr>10.99.0.1</ipaddr>
+			<subnet>24</subnet>
+		<opt1>
+			<if>em2</if>
+			<descr><![CDATA[OPT1]]></descr>
+			<ipaddr>10.10.1.1</ipaddr>
+			<subnet>24</subnet>
+		<opt2>
+			<if>em3</if>
+			<descr><![CDATA[OPT2]]></descr>
+			<ipaddr>10.10.2.1</ipaddr>
+			<subnet>24</subnet>
+		<opt3>
+			<if>em4</if>
+			<descr><![CDATA[OPT3]]></descr>
+			<ipaddr>10.10.3.1</ipaddr>
+			<subnet>24</subnet>
+		<opt4>
+			<if>em5</if>
+			<descr><![CDATA[OPT4]]></descr>
+			<ipaddr>10.10.9.1</ipaddr>
+			<subnet>24</subnet>
+		<opt5>
+			<if>em6</if>
+			<descr><![CDATA[OPT5]]></descr>
+			<ipaddr>10.66.0.1</ipaddr>
+			<subnet>24</subnet>
+--- counts in config
+aliases: 0  nat rules: 0  filter rules: 2
+--- descr/name lines (first 40)
+			<name>all</name>
+			<name>admins</name>
+			<name>admin</name>
+			<descr><![CDATA[System Administrator]]></descr>
+			<descr><![CDATA[WAN]]></descr>
+			<descr><![CDATA[OPT1]]></descr>
+			<descr><![CDATA[OPT2]]></descr>
+			<descr><![CDATA[OPT3]]></descr>
+			<descr><![CDATA[OPT4]]></descr>
+			<descr><![CDATA[OPT5]]></descr>
+			<descr><![CDATA[Default allow LAN to any rule]]></descr>
+			<descr><![CDATA[Default allow LAN IPv6 to any rule]]></descr>
+			<name>WAN_DHCP</name>
+			<descr><![CDATA[Interface WAN_DHCP Gateway]]></descr>
+			<name>WAN_DHCP6</name>
+			<descr><![CDATA[Interface WAN_DHCP6 Gateway]]></descr>
+		<descr><![CDATA[GUI default (6b04f0aa95520)]]></descr>
+			<name>System Patches</name>
+			<descr><![CDATA[A package to apply and maintain custom system patches.]]></descr>
+			<name>Patches</name>
+--- pf
+Status: Enabled for 0 days 01:04:44           Debug: Urgent
+
+Interface Stats for em1               IPv4             IPv6
+  Bytes In                           47751                0
+rules loaded:      116
+LAN__NETWORK
+OPT1__NETWORK
+OPT2__NETWORK
+OPT3__NETWORK
+OPT4__NETWORK
+OPT5__NETWORK
+WAN__NETWORK
+_nat64reserved_
+bogons
+bogonsv6
+snort2c
+sshguard
+tonatsubnets
+virusprot
+--- time
+Fri Dec 18 19:09:02 UTC 2026
+     remote           refid      st t when poll reach   delay   offset  jitter
+==============================================================================
+ 2.pfsense.pool. .POOL.          16 p    -   64    0    0.000   +0.000   0.000
+*196.10.99.182   .GPS.            1 u   84  128  377  201.913   +7.117   3.365
++196.10.98.182   .GPS.            1 u   92  128  373  216.145   +8.971   4.321
+-196.10.54.58    183.3.52.101     2 u   38  256  377  203.501   -0.216   4.758
+--- packages
+libevent-2.1.12                API for executing callback functions on events or timeouts
+lua-resty-core-0.1.32          New FFI-based Lua API for OpenResty NGINX Lua modules
+pcsc-lite-2.5.1,2              Middleware library to access a smart card using SCard API (PC/SC)
+pfSense-pkg-System_Patches-2.3.6_1 pfSense package System_Patches
+--- internet from WAN
+1 packets transmitted, 1 packets received, 0.0% packet loss
+round-trip min/avg/max/stddev = 53.823/53.823/53.823/0.000 ms
+fetch: https://pkg.pfsense.org/: Address family for host not supported
+WARN pkg server NOT reachable
+--- sshd
+root    sshd       72849  7 tcp4  *:22                  *:*                  
+BLOCK RESULT: DONE
+/tmp/p25_B01-pfsense-inventory.sh: 
+: not found

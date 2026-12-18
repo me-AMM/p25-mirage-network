@@ -1,0 +1,12 @@
+{
+    "run":  "trial-C-loud",
+    "setup":  "C",
+    "style":  "loud",
+    "decoy_touched":  true,
+    "alarm_delay_s":  0.008,
+    "quarantined":  true,
+    "touch_to_quarantine_s":  0.028,
+    "real_file_access":  false,
+    "twin_access":  true,
+    "attack_seconds":  4.5
+}

@@ -1,0 +1,11 @@
+﻿EPOCH=1797628384
+INFO T1-icmp-decoy alerts_new=0 first_sensor=ids:2500001:10.10.2.104 alarm_s=0.035 quarantined=True touch_to_q_s=0.054 last_sid=
+GATE T1-icmp-decoy: PASS
+INFO T2-closed-port-decoy alerts_new=0 first_sensor=ids:2500001:10.10.2.105 alarm_s=0.082 quarantined=True touch_to_q_s=0.098 last_sid=
+GATE T2-closed-port-decoy: PASS
+INFO T3-baseline-O1 alerts_new=0 first_sensor= alarm_s= quarantined=False touch_to_q_s= last_sid=
+GATE T3-baseline-O1: PASS
+INFO T4-bulk-read alerts_new=0 first_sensor=ids:2500002:10.10.3.20 alarm_s=0.023 quarantined=True touch_to_q_s=0.039 last_sid=
+GATE T4-bulk-read: PASS
+INFO final quarantined in state: none
+BLOCK RESULT: PASS

@@ -1,0 +1,35 @@
+﻿##### B41-trial-C-loud.ps1
+RUN trial-C-loud  setup=C  style=loud
+Select-String : Cannot find path 'C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\evidence\runs\trial-C-loud\hr-db.log' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:63 char:11
++ $real = @(Select-String -Path (Join-Path $dir 'hr-db.log') -Pattern ' ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...-loud\hr-db.log:String) [Select-String], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+Select-String : Cannot find path 'C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\evidence\runs\trial-C-loud\twin-hr-db.log' because it does not exist.
+At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\interactive\run-experiment.ps1:64 char:11
++ $twin = @(Select-String -Path (Join-Path $dir 'twin-hr-db.log') -Patt ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...\twin-hr-db.log:String) [Select-String], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+
+
+run                   : trial-C-loud
+setup                 : C
+style                 : loud
+decoy_touched         : True
+alarm_delay_s         : 0.01
+quarantined           : True
+touch_to_quarantine_s : 0.034
+real_file_access      : False
+twin_access           : False
+attack_seconds        : 315.6
+
+
+
+
+quarantined=True real_file_access=False twin_access=False touch_to_quarantine_s=0.034
+GATE trial C-loud: FAIL
+BLOCK RESULT: FAIL

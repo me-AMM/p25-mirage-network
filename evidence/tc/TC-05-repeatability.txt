@@ -1,0 +1,14 @@
+TC-05 repeatability: same loud attack 5 times, setup C
+runs=5 quarantined=5 real_safe+twin=5 alarm_s min/mean/max=0.005/0.02/0.042 touch_to_q_s min/mean/max=0.053/0.097/0.145
+
+
+run           alarm_delay_s touch_to_quarantine_s real_file_access twin_access first_sensor           ids_alerts
+---           ------------- --------------------- ---------------- ----------- ------------           ----------
+TC05-C-loud-1 0.027         0.145                 False            True        ids:2500003:10.10.3.21 4         
+TC05-C-loud-2 0.005         0.053                 False            True        d2-101                 4         
+TC05-C-loud-3 0.006         0.061                 False            True        ids:2500001:10.10.3.32 4         
+TC05-C-loud-4 0.042         0.102                 False            True        d2-112                 4         
+TC05-C-loud-5 0.022         0.123                 False            True        ids:2500001:10.10.3.31 4         
+
+
+

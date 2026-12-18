@@ -1,0 +1,17 @@
+﻿##### B12-mirage-macvlan.sh
+EPOCH=1797621942
+--- promisc service
+enabled
+active
+zone1 promisc flag: 1
+zone2 promisc flag: 1
+zone3 promisc flag: 1
+twins promisc flag: 1
+created net-zone1
+created net-zone2
+created net-zone3
+created net-twins
+--- gVisor smoke test
+GATE gvisor: PASS
+GATE macvlan-networks 4/4: PASS
+BLOCK RESULT: PASS

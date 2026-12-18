@@ -1,0 +1,7 @@
+﻿##### B30-controller-key.ps1
+EPOCH=1797623473
+config.xml backup: C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\backups\pfsense-B30-20261218-215113.xml
+KEY_STATE=1
+1
+GATE controller key authorized on pfSense: PASS
+BLOCK RESULT: PASS

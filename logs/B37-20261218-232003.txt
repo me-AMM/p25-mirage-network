@@ -1,0 +1,6 @@
+﻿##### B37-profile-ids.sh
+EPOCH=1797628805
+INFO controller patched
+GATE controller compiles: PASS
+GATE ids running in profile C: PASS
+BLOCK RESULT: PASS

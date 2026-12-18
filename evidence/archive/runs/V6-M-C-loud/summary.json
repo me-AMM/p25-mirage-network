@@ -1,0 +1,14 @@
+{
+    "run":  "V6-M-C-loud",
+    "setup":  "C",
+    "style":  "loud",
+    "decoy_touched":  true,
+    "alarm_delay_s":  0.028,
+    "quarantined":  true,
+    "touch_to_quarantine_s":  0.087,
+    "real_file_access":  false,
+    "twin_access":  true,
+    "attack_seconds":  4.7,
+    "first_sensor":  "d2-112",
+    "ids_alerts":  4
+}
