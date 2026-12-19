@@ -1,0 +1,19 @@
+K2 attack from Kali 10.66.0.66 (2026-12-19T02:13:04)
+profile=C attack_s=73.2 touches=33 [cowrie=6 shallow=16 ids=11] first_sensor=d2-102 alarm_s=0.017 quarantined=True touch_to_q_s=0.092 ids_alerts=11 pf_block_lines_from_kali=64
+
+--- tool output
+=== nmap
+hosts_with_open_ports=15
+=== hydra (Cowrie decoy 10.10.2.101)
+[ERROR] all children were disabled due too many connection errors
+0 of 1 target completed, 0 valid password found
+=== nikto (decoy 10.10.2.110:80)
+
+--- IDS signatures (count x sid signature)
+10x 2500001 P25 DECOY touch (any protocol or port)
+1x 2500003 P25 SSH brute force (5+ new SSH connections in 30 s)
+
+--- pfSense block lines from Kali (last 3)
+Dec 19 00:12:54 pfSense filterlog[35800]: 1,103,,1797637303,em6,match,block,in,4,0x0,,64,17939,0,DF,6,tcp,60,10.66.0.66,10.10.2.110,34690,80,0,S,2055421173,,64240,,mss;sa
+Dec 19 00:12:55 pfSense filterlog[35800]: 1,103,,1797637303,em6,match,block,in,4,0x0,,64,17940,0,DF,6,tcp,60,10.66.0.66,10.10.2.110,34690,80,0,S,2055421173,,64240,,mss;sa
+Dec 19 00:12:57 pfSense filterlog[35800]: 1,103,,1797637303,em6,match,block,in,4,0x0,,64,17941,0,DF,6,tcp,60,10.66.0.66,10.10.2.110,34690,80,0,S,2055421173,,64240,,mss;sa

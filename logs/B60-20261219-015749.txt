@@ -1,0 +1,70 @@
+﻿##### B60-package-github.ps1
+EPOCH=1797638270
+GATE archive: PASS (51 run folders moved)
+GATE src refreshed: PASS
+GATE leak scan (917 files, DB password / token / private keys): PASS
+GATE evidence hashes: PASS (740 files)
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B00-local-inventory.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B01-pfsense-inventory.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B02-mirage-inventory.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B03-pc17-inventory.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B04-recon.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B10-win-routes.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B11-pc17-zone1.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B12-mirage-macvlan.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B13-snapshots.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B14-pfsense-policy.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B19-snapshot-before-ids.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B20-hr-db-and-twin.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B21-decoys.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B22-pc17-breadcrumbs-o1.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B30-controller-key.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B30a-fix-authorized-keys.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B31-controller-install.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B32-ids.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B33-ids-gate.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B34-ids-tune.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B35-controller-fixes.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B36-nat-guard.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B37-profile-ids.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B38-snapshot-ids-working.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B39-mirage-outside-nic.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B40-attack-prep.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B41-trial-C-loud.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B42-ids-coverage.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B43-decoys-gvisor.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B44-tiers-autorelease.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B45-tier-gate.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B46-snapshot-hardened.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B47-dashboard.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B48-ids-dedupe.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B49-dedupe-epoch.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B50-all-runs.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B51-all-runs-v2.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B52-all-runs-v3.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B53-all-runs-v4.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B54-all-runs-v5.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B55-all-runs-v6.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B56-pf-log-outside.sh', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B57-tc-checks.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B58-freeze-nat-tc03.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B59-final-runs-v7.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'blocks/B60-package-github.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'interactive/S01-mirage-sudo.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'interactive/run-experiment.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'run.ps1', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/dashboard/dash.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/dashboard/index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/ids/disabled-sids.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/ids/p25-local.rules', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/mirage.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/systemd-units.txt', LF will be replaced by CRLF the next time Git touches it
+INFO tracked files 918
+INFO gh https://github.com/me-AMM/p25-mirage-network
+INFO gh To https://github.com/me-AMM/p25-mirage-network.git
+INFO gh  * [new branch]      HEAD -> main
+INFO gh branch 'main' set up to track 'origin/main'.
+GATE pushed to private repo https://github.com/me-AMM/p25-mirage-network: PASS
+BLOCK RESULT: PASS

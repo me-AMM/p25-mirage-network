@@ -1,0 +1,15 @@
+﻿##### B61-kali-attacks.ps1
+EPOCH=1797638992
+GATE Kali ssh + tools: PASS
+INFO K1 profile=B attack_s=48.3 touches=3089 [ids=14 shallow=3065 cowrie=10] first_sensor=ids:2500001:10.10.2.105 alarm_s=0.038 quarantined=False touch_to_q_s= ids_alerts=14 pf_block_lines_from_kali=0
+INFO K1 sig 10x 2500001 P25 DECOY touch (any protocol or port)
+INFO K1 sig 1x 2001972 ET SCAN Behavioral Unusually fast Terminal Server Traffic Potential Scan or Infection (Inbound)
+INFO K1 sig 1x 2006546 ET SCAN LibSSH Based Frequent SSH Connections Likely BruteForce Attack
+INFO K1 sig 1x 2500003 P25 SSH brute force (5+ new SSH connections in 30 s)
+INFO K1 sig 1x 2001219 ET SCAN Potential SSH Scan
+GATE K1 detection, no response: PASS
+INFO K2 profile=C attack_s=73.2 touches=33 [cowrie=6 shallow=16 ids=11] first_sensor=d2-102 alarm_s=0.017 quarantined=True touch_to_q_s=0.092 ids_alerts=11 pf_block_lines_from_kali=64
+INFO K2 sig 10x 2500001 P25 DECOY touch (any protocol or port)
+INFO K2 sig 1x 2500003 P25 SSH brute force (5+ new SSH connections in 30 s)
+GATE K2 Kali quarantined: PASS
+BLOCK RESULT: PASS
