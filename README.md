@@ -7,6 +7,10 @@ All data is synthetic. No live malware. Lab addresses only.
 > AI disclosure: the block scripts, controller, dashboard and test tooling were written with AI assistance (Claude) and run by
 > the team; see the contribution ledger / disclosure log. The report narrative is written by the team.
 
+![architecture](docs/architecture.png)
+
+**Final results** (`evidence/results-v7.csv`, after the freeze): quarantine 0.131 s after the first decoy touch (goal 5 s); the loud intruder reads only the twin; TC-01..TC-05 pass (`evidence/tc/`); 5 repeats: touch-to-quarantine 0.053-0.145 s.
+
 ## Environment (versions as built, Dec 2026)
 | Item | Version / size |
 |---|---|
