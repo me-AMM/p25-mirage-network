@@ -1,16 +1,6 @@
-﻿##### B64-coverage.ps1
-EPOCH=1797639761
-Get-Content : Could not find a part of the path 'C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\'.
-At C:\Users\xahme\Desktop\YEAR 2\cyber\mirage\p25\blocks\B64-coverage.ps1:22 char:40
-+   if(Test-Path $tlFile){ foreach($l in Get-Content $tlFile){ if($l -m ...
-+                                        ~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : ObjectNotFound: (C:\Users\xahme\...ber\mirage\p25\:String) [Get-Content], DirectoryNotFo 
-   undException
-    + FullyQualifiedErrorId : GetContentReaderDirectoryNotFoundError,Microsoft.PowerShell.Commands.GetContentCommand
- 
-INFO V7-M-B-loud: cowrie=8 shallow=15 p25=4 et=0 ti=0 [3/5]
-INFO V7-M-B-quiet: cowrie=0 shallow=0 p25=2 et=0 ti=0 [1/5]
-INFO K1 (profile B): cowrie=10 shallow=3065 p25=11 et=3 ti=0 [4/5]
-INFO TI check: cowrie=0 shallow=0 p25=1 et=0 ti=1 [2/5]
-GATE coverage 4/4, TI feed fired: PASS
+﻿##### B65-snapshot-final.ps1
+INFO C: free GB: 68
+GATE snapshot pfsense: PASS
+GATE snapshot mirage: PASS
+GATE snapshot pc17: PASS
 BLOCK RESULT: PASS
