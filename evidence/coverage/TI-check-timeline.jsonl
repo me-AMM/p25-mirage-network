@@ -1,0 +1,2 @@
+{"event": "touch", "tier": "alert", "src": "10.66.0.66", "decoy": "ids:2500010:10.99.0.2", "dport": 40031, "touch_ts": 1797639792.456111, "alarm_delay_s": 0.06, "first": true, "profile": "B", "protected": false, "t": 1797639792.5160873}
+{"event": "touch", "tier": "quarantine", "src": "10.66.0.66", "decoy": "ids:2500001:10.10.2.104", "dport": "ICMP", "touch_ts": 1797639792.63231, "alarm_delay_s": 0.089, "first": false, "profile": "B", "protected": false, "t": 1797639792.7210257}

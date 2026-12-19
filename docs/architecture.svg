@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<defs>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e8449"/></marker>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="30" text-anchor="middle" font-size="20" font-weight="600">P25 Mirage Network: lab architecture</text>
+<text x="600" y="50" text-anchor="middle" fill="#555">default deny on every zone - decoys + Suricata detect - controller quarantines and redirects to the twin</text>
+<rect x="490" y="320" width="220" height="120" rx="10" fill="#fdebd0" stroke="#b9770e" stroke-width="2"/>
+<text x="600" y="345" text-anchor="middle" font-weight="600" font-size="15">pfSense CE 2.9.2</text>
+<text x="600" y="365" text-anchor="middle">default-deny firewall, rules logged</text>
+<text x="600" y="383" text-anchor="middle">table QUARANTINE</text>
+<text x="600" y="401" text-anchor="middle">rdr 10.10.3.20:5432 -&gt; 10.10.9.20</text>
+<text x="600" y="419" text-anchor="middle">Outside: block QUARANTINE</text>
+<rect x="60" y="90" width="300" height="120" rx="8" fill="#eaf2fb" stroke="#2e86c1"/><text x="72" y="112" font-weight="600">Zone1 office 10.10.1.0/24 (em2)</text>
+<rect x="80" y="125" width="260" height="70" rx="6" fill="#fff" stroke="#2e86c1"/><text x="210" y="150" text-anchor="middle" font-weight="600">pc-17 .17 (assumed breach)</text><text x="210" y="170" text-anchor="middle" fill="#555">breadcrumbs: .pgpass, ssh config, notes</text>
+<rect x="60" y="560" width="300" height="110" rx="8" fill="#fbeee6" stroke="#c0392b"/><text x="72" y="582" font-weight="600">Outside 10.66.0.0/24 (em6)</text>
+<rect x="80" y="595" width="260" height="60" rx="6" fill="#fff" stroke="#c0392b"/><text x="210" y="620" text-anchor="middle" font-weight="600">Kali .66 (attacker)</text><text x="210" y="640" text-anchor="middle" fill="#555">may reach decoys + pc-17:22 only</text>
+<rect x="840" y="80" width="320" height="140" rx="8" fill="#eafaf1" stroke="#1e8449"/><text x="852" y="102" font-weight="600">Zone2 servers 10.10.2.0/24 (em3)</text>
+<text x="852" y="125">decoys .101-.112 (gVisor)</text><text x="852" y="145">- 3 Cowrie fake SSH (fs-archive, backup-02, gitlab)</text><text x="852" y="165">- 9 shallow listeners (22/80/445/3389/...)</text><text x="852" y="185" fill="#555">any packet to a decoy = alarm</text>
+<rect x="840" y="250" width="320" height="140" rx="8" fill="#f4ecf7" stroke="#7d3c98"/><text x="852" y="272" font-weight="600">Zone3 data 10.10.3.0/24 (em4)</text>
+<text x="852" y="295" font-weight="600">hr-db .20 PostgreSQL 17 (REAL data)</text><text x="852" y="315">decoys .31 hr-files, .32 fin-share (Cowrie),</text><text x="852" y="335">.33 shallow</text><text x="852" y="355" fill="#555">in-namespace DROP for quarantined sources</text>
+<rect x="840" y="420" width="320" height="90" rx="8" fill="#fef9e7" stroke="#b7950b"/><text x="852" y="442" font-weight="600">Twins 10.10.9.0/24 (em5)</text><text x="852" y="465">twin-hr-db .20 (synthetic look-alike data)</text><text x="852" y="485" fill="#555">only quarantined sources land here</text>
+<rect x="60" y="300" width="300" height="200" rx="8" fill="#f2f3f4" stroke="#566573"/><text x="72" y="322" font-weight="600">Admin 10.99.0.0/24 (em1)</text>
+<rect x="80" y="335" width="260" height="150" rx="6" fill="#fff" stroke="#566573"/><text x="210" y="356" text-anchor="middle" font-weight="600">mirage .10 (Ubuntu, Docker)</text>
+<text x="92" y="378">- Suricata 8 IDS: 5 sniff NICs</text><text x="92" y="396">  (zone1/2/3, twins, outside)</text><text x="92" y="414">- controller mirage.py (tiers, ttl)</text><text x="92" y="432">- all decoys, hr-db, twin containers</text><text x="92" y="450">- SOC dashboard :2017 (token)</text><text x="92" y="468">- live-test kit (pcap/scan/log)</text>
+<line x1="360" y1="160" x2="490" y2="345" stroke="#333" stroke-width="1.5"/><line x1="360" y1="615" x2="490" y2="420" stroke="#333" stroke-width="1.5"/>
+<line x1="710" y1="345" x2="840" y2="160" stroke="#333" stroke-width="1.5"/><line x1="710" y1="380" x2="840" y2="320" stroke="#333" stroke-width="1.5"/><line x1="710" y1="415" x2="840" y2="465" stroke="#333" stroke-width="1.5"/>
+<line x1="360" y1="400" x2="490" y2="390" stroke="#333" stroke-width="1.5"/>
+<path d="M 340 140 C 600 70, 760 90, 838 140" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#r)"/><text x="560" y="88" fill="#c0392b" font-weight="600">1 intruder touches a decoy</text>
+<path d="M 990 225 C 820 250, 420 250, 300 333" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/><text x="470" y="250" fill="#c0392b" font-weight="600">2 decoy log / IDS alert -&gt; controller (~0.03 s)</text>
+<path d="M 345 470 C 420 520, 470 470, 520 437" fill="none" stroke="#c0392b" stroke-width="2" marker-end="url(#r)"/><text x="380" y="535" fill="#c0392b" font-weight="600">3 pfctl add QUARANTINE (~0.1 s)</text>
+<path d="M 340 185 C 560 560, 780 560, 838 480" fill="none" stroke="#1e8449" stroke-width="2.5" marker-end="url(#g)"/><text x="610" y="600" fill="#1e8449" font-weight="600">4 its DB query to 10.10.3.20 is redirected to the twin</text>
+<rect x="420" y="660" width="740" height="80" rx="8" fill="#fbfcfc" stroke="#aaa"/>
+<text x="435" y="682" font-weight="600">Profiles</text><text x="510" y="682">A firewall only - B honeypot + IDS alerts - C full Mirage (quarantine + twin)</text>
+<text x="435" y="704" font-weight="600">Tiers</text><text x="510" y="704">quarantine: decoy logs, 2500001 decoy touch, 2500002 bulk read ; alert only: ET, 2500003, TI 2500010</text>
+<text x="435" y="726" font-weight="600">Limits</text><text x="510" y="726">quiet stolen-credential read caught after the read - twin fingerprintable - one host (mirage) for all sensors</text>
+</svg>

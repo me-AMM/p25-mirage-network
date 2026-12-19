@@ -1,0 +1,6 @@
+PCAP replay: zone1.pcap
+alerts: 0
+
+signatures:
+
+alerting sources:

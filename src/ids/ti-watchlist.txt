@@ -1,0 +1,4 @@
+# P25 local threat-intel watchlist (lab IOCs). Format: IP  # note
+10.66.0.66  # Kali, lab attacker host (Outside)
+10.66.0.99  # simulated C2 address (Outside, unused)
+203.0.113.50  # TEST-NET-3 documentation IOC (never routable here)

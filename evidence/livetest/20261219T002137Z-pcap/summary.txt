@@ -1,0 +1,10 @@
+PCAP replay: zone1.pcap
+alerts: 3
+
+signatures:
+     1 x 2500003 P25 SSH brute force (5+ new SSH connections in 30 s)
+     1 x 2500001 P25 DECOY touch (any protocol or port)
+     1 x 2500002 P25 bulk read of salaries table
+
+alerting sources:
+     3 x 10.10.1.17  (would be quarantined if sid 2500001/2500002)

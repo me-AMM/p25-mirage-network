@@ -1,0 +1,5 @@
+Log input: hr-db.log
+distinct IPs: 1
+
+top IPs (count, decoy?, touched a decoy?, quarantined now?):
+      7  10.10.1.17                    

@@ -1,0 +1,6 @@
+﻿EPOCH=1797639691
+GATE livetest installed: PASS
+GATE pcap replay (alerts: 3): PASS
+GATE scan triage (decoys in this scan: 15 of 64 hosts -> a): PASS
+GATE log triage: PASS
+BLOCK RESULT: PASS

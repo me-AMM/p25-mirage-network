@@ -43,13 +43,15 @@ Default deny on every zone; P25 pass rules are logged. Quarantine = pfSense tabl
 | `evidence\tc\` | brief example checks TC-01..TC-05 (+ `results-tc05.csv`, `runs\TC05-*`); `evidence\SHA256SUMS-all.txt` hashes every evidence file |
 | `evidence\archive\` | superseded / invalid runs (kept for honesty, see notes inside) |
 | `logs\` | output of every block run |
+| `docs\` | architecture.svg/png, demo-runsheet.md (demo + live test + backup plan) |
+| `evidence\coverage\`, `evidence\kali\`, `evidence\livetest\` | stretch coverage matrix (+ TI feed), Kali runs, live-test kit outputs |
 
 ## Install (order)
 1. VMs and networks as in the topology; snapshot (`B13`, `B19`, `B38`, `B46`).
 2. Elevated PowerShell on the PC: `.\run.ps1 B10` (routes to the lab; repeat after every PC reboot).
 3. `B11`, `B12` (pc-17 Zone1 NIC, mirage macvlan + gVisor), `B14` (pfSense policy), `B20` (hr-db + twin), `B21` (decoys),
    `B22` (pc-17 breadcrumbs + O1), `B30`/`B30a` (controller key), `B31` (controller), `B32`-`B37` (IDS, tuning, fixes),
-   `B39` (mirage Outside sniff NIC), `B42`-`B44`, `B48`, `B49` (IDS coverage, gVisor decoys, tiers, dedupe), `B47` (dashboard), `B56` (logging + Outside rules), `B58` (freeze), `B60` (package + GitHub).
+   `B39` (mirage Outside sniff NIC), `B42`-`B44`, `B48`, `B49` (IDS coverage, gVisor decoys, tiers, dedupe), `B47` (dashboard), `B56` (logging + Outside rules), `B58` (freeze), `B60` (package + GitHub), `B61` (Kali), `B62` (live-test kit), `B63` (TI feed), `B64` (coverage). After the demo only: `B99 -DemoIsDone` (cleanup).
 4. Secrets are created on mirage only (`~/p25/secrets/.env`, controller key, dashboard token) and are **not** in this repo.
 
 ## Run

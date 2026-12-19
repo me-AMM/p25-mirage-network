@@ -1,0 +1,5 @@
+﻿##### B63-ti-feed.sh
+EPOCH=1797639731
+INFO watchlist IPs: 3
+GATE TI rule loaded (286 rules): PASS
+BLOCK RESULT: PASS
